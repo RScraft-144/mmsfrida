@@ -1,0 +1,84 @@
+     ____
+    / _  |   Frida 17.31.1 - A world-class dynamic instrumentation toolkit
+   | (_| |
+    > _  |   Commands:
+   /_/ |_|       help      -> Displays the help system
+   . . . .       object?   -> Display information about 'object'
+   . . . .       exit/quit -> Exit
+   . . . .
+   . . . .   Prefer a GUI? Luma is the official Frida app, with a live REPL,
+   . . . .   persistent sessions & collaboration. https://luma.frida.re/
+   . . . .
+   . . . .   Connected to LAVA LXX504 (id=AGN2DK23IB034356)
+Attaching...
+[+] empty script, resuming
+[+] connect redirect installed (v4+v6)
+[LAVA LXX504::Gadget ]-> [redir-fail] fd=365 fam=2 errno=-999
+[redir-fail] fd=365 fam=2 errno=-999
+[redir-fail] fd=365 fam=2 errno=-999
+[redir-fail] fd=365 fam=2 errno=-999
+[redir-fail] fd=388 fam=2 errno=-999
+[redir-fail] fd=388 fam=2 errno=-999
+[redir-fail] fd=388 fam=2 errno=-999
+[redir-fail] fd=388 fam=2 errno=-999
+[redir-fail] fd=388 fam=2 errno=-999
+[redir-fail] fd=388 fam=2 errno=-999
+[redir-fail] fd=388 fam=2 errno=-999
+[redir-fail] fd=388 fam=2 errno=-999
+[redir-fail] fd=398 fam=2 errno=-999
+[redir-fail] fd=398 fam=2 errno=-999
+[redir-fail] fd=398 fam=2 errno=-999
+[redir-fail] fd=398 fam=2 errno=-999
+[redir-fail] fd=390 fam=2 errno=-999
+[redir-fail] fd=390 fam=2 errno=-999
+[redir-fail] fd=390 fam=2 errno=-999
+[redir-fail] fd=390 fam=2 errno=-999
+[redir-fail] fd=404 fam=2 errno=-999
+[redir-fail] fd=404 fam=2 errno=-999
+[redir-fail] fd=404 fam=2 errno=-999
+[redir-fail] fd=387 fam=2 errno=-999
+[redir-fail] fd=387 fam=2 errno=-999
+[redir-fail] fd=387 fam=2 errno=-999
+[redir-fail] fd=387 fam=2 errno=-999
+[redir-fail] fd=391 fam=2 errno=-999
+[redir-fail] fd=391 fam=2 errno=-999
+[redir-fail] fd=391 fam=2 errno=-999
+[redir-fail] fd=391 fam=2 errno=-999
+[redir-fail] fd=5 fam=2 errno=-999
+[redir-fail] fd=5 fam=2 errno=-999
+[redir-fail] fd=5 fam=2 errno=-999
+[redir-fail] fd=5 fam=2 errno=-999
+[redir-fail] fd=392 fam=2 errno=-999
+[redir-fail] fd=392 fam=2 errno=-999
+[redir-fail] fd=392 fam=2 errno=-999
+[redir-fail] fd=392 fam=2 errno=-999
+[redir-fail] fd=396 fam=2 errno=-999
+[redir-fail] fd=396 fam=2 errno=-999
+[redir-fail] fd=396 fam=2 errno=-999
+[redir-fail] fd=396 fam=2 errno=-999
+[redir-fail] fd=353 fam=2 errno=-999
+[redir-fail] fd=353 fam=2 errno=-999
+[redir-fail] fd=353 fam=2 errno=-999
+[redir-fail] fd=353 fam=2 errno=-999
+[redir-fail] fd=399 fam=2 errno=-999
+[redir-fail] fd=399 fam=2 errno=-999
+[redir-fail] fd=399 fam=2 errno=-999
+[redir-fail] fd=399 fam=2 errno=-999
+[redir-fail] fd=411 fam=2 errno=-999
+[redir-fail] fd=411 fam=2 errno=-999
+[redir-fail] fd=411 fam=2 errno=-999
+[redir-fail] fd=411 fam=2 errno=-999
+[redir-fail] fd=411 fam=2 errno=-999
+[redir-fail] fd=411 fam=2 errno=-999
+[redir-fail] fd=411 fam=2 errno=-999
+[redir-fail] fd=411 fam=2 errno=-999
+[redir-fail] fd=446 fam=2 errno=-999
+[redir-fail] fd=446 fam=2 errno=-999
+[redir-fail] fd=446 fam=2 errno=-999
+[redir-fail] fd=446 fam=2 errno=-999
+[redir-fail] fd=451 fam=2 errno=-999
+[redir-fail] fd=451 fam=2 errno=-999
+[redir-fail] fd=451 fam=2 errno=-999
+[redir-fail] fd=451 fam=2 errno=-999
+
+Thank you for using Frida!

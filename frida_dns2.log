@@ -1,0 +1,52 @@
+     ____
+    / _  |   Frida 17.31.1 - A world-class dynamic instrumentation toolkit
+   | (_| |
+    > _  |   Commands:
+   /_/ |_|       help      -> Displays the help system
+   . . . .       object?   -> Display information about 'object'
+   . . . .       exit/quit -> Exit
+   . . . .
+   . . . .   Prefer a GUI? Luma is the official Frida app, with a live REPL,
+   . . . .   persistent sessions & collaboration. https://luma.frida.re/
+   . . . .
+   . . . .   Connected to LAVA LXX504 (id=AGN2DK23IB034356)
+Attaching...
+[+] CA file written: /data/user/0/pl.mediamarkt/cache/mitm-ca.pem
+[+] hooked open
+[+] hooked openat
+[+] hooked fopen
+[+] hooked access
+[+] hooked faccessat
+[+] CA redirect active
+[+] dns redirect installed
+[LAVA LXX504::Gadget ]-> [dns-redirect] mediamarkt.pl
+[dns-redirect] mediamarkt.pl
+[redirect:open] /apex/com.android.conscrypt/cacerts/a3170531.0
+[redirect:open] /apex/com.android.conscrypt/cacerts/a3170531.1
+[redirect:open] /apex/com.android.conscrypt/cacerts/a3170531.2
+[redirect:open] /apex/com.android.conscrypt/cacerts/a3170531.3
+[redirect:open] /apex/com.android.conscrypt/cacerts/a3170531.4
+[dns-redirect] mediamarkt.pl
+[dns-redirect] mediamarkt.pl
+[dns-redirect] mediamarkt.pl
+[dns-redirect] mediamarkt.pl
+[dns-redirect] mediamarkt.pl
+[dns-redirect] mediamarkt.pl
+[dns-redirect] mediamarkt.pl
+[dns-redirect] mediamarkt.pl
+[dns-redirect] mediamarkt.pl
+[dns-redirect] mediamarkt.pl
+[dns-redirect] mediamarkt.pl
+[dns-redirect] mediamarkt.pl
+[dns-redirect] mediamarkt.pl
+[dns-redirect] mediamarkt.pl
+[dns-redirect] mediamarkt.pl
+[dns-redirect] mediamarkt.pl
+[dns-redirect] mediamarkt.pl
+[dns-redirect] mediamarkt.pl
+[dns-redirect] mediamarkt.pl
+[dns-redirect] mediamarkt.pl
+[dns-redirect] mediamarkt.pl
+[dns-redirect] mediamarkt.pl
+
+Thank you for using Frida!

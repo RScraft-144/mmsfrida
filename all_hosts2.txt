@@ -1,0 +1,40 @@
+MediaMarkt PL app — hosts observed 2026-12-11
+Device: LAVA LXX504, Android 15, arm64-v8a
+Method: live mitmproxy listeners (regular 8000 / transparent 8001), Frida
+        connect() tracing, verbose Frida log scans, and app-memory strings.
+
+PRIORITY: the GraphQL API host
+--------------------------------------------------------------------------------
+mediamarkt.pl                    HTTPS 443   <- GraphQL API
+                                  https://mediamarkt.pl/api/v1/graphql
+                                  Resolved to Cloudflare 141.101.90.96-99
+                                  and IPv6 2a06:98c1:... (Dart resolved both).
+                                  This is the only host that serves GraphQL.
+
+Other MediaMarkt hosts seen (memory strings / DNS / logs)
+--------------------------------------------------------------------------------
+www.mediamarkt.pl                (web/app webview references)
+prelive.mediamarkt.com           (pre-production host referenced by app config)
+pickup.mediamarkt.de             (pickup-service references in memory)
+www.mediamarkt.be                (memory string, likely shared config)
+
+Supporting Google / telemetry hosts the app contacted
+--------------------------------------------------------------------------------
+firestore.googleapis.com
+firebaseinstallations.googleapis.com
+android.apis.google.com
+android.googleapis.com
+clients4.google.com
+o1040326.ingest.us.sentry.io
+
+NOTES
+--------------------------------------------------------------------------------
+- mitmproxy saw the Google/Sentry hosts above only as failed TLS handshakes
+  (certificate unknown). It never received a mediamarkt.pl connection: the Dart
+  stack kept connecting directly to the Cloudflare IPs.
+- Instagram / WhatsApp / Facebook CDN hosts also appeared in the device-wide
+  proxy log; those belong to other apps on the phone, not to MediaMarkt, and are
+  not part of this capture.
+- 141.101.90.96, .97, .98, .99 are IPs, not hostnames: Cloudflare edge addresses
+  for mediamarkt.pl.
+- Full raw HTTP/1.1 requests (host + all headers) are in graphql_requests.txt.

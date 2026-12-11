@@ -1,0 +1,145 @@
+     ____
+    / _  |   Frida 17.31.1 - A world-class dynamic instrumentation toolkit
+   | (_| |
+    > _  |   Commands:
+   /_/ |_|       help      -> Displays the help system
+   . . . .       object?   -> Display information about 'object'
+   . . . .       exit/quit -> Exit
+   . . . .
+   . . . .   Prefer a GUI? Luma is the official Frida app, with a live REPL,
+   . . . .   persistent sessions & collaboration. https://luma.frida.re/
+   . . . .
+   . . . .   Connected to LAVA LXX504 (id=AGN2DK23IB034356)
+Attaching...
+[+] trace installed
+[LAVA LXX504::Gadget ]-> [connect 338] v6:443 -> 127.0.0.1:8001 ret=0xffffffff errno=-1
+[connect 338] v6:443 -> 127.0.0.1:8001 ret=0xffffffff errno=-1
+[connect 338] 34.160.81.0:443 -> 127.0.0.1:8001 ret=0xffffffff errno=-1
+[connect 359] 141.101.90.96:443 -> 127.0.0.1:8001 ret=0xffffffff errno=-1
+[connect 359] 141.101.90.99:443 -> 127.0.0.1:8001 ret=0xffffffff errno=-1
+[connect 359] 141.101.90.97:443 -> 127.0.0.1:8001 ret=0xffffffff errno=-1
+[connect 359] 141.101.90.98:443 -> 127.0.0.1:8001 ret=0xffffffff errno=-1
+[connect 359] v6:443 -> 127.0.0.1:8001 ret=0xffffffff errno=-1
+[connect 359] v6:443 -> 127.0.0.1:8001 ret=0xffffffff errno=-1
+[connect 359] v6:443 -> 127.0.0.1:8001 ret=0xffffffff errno=-1
+[connect 359] v6:443 -> 127.0.0.1:8001 ret=0xffffffff errno=-1
+[connect 381] 141.101.90.96:443 -> 127.0.0.1:8001 ret=0xffffffff errno=-1
+[connect 381] 141.101.90.99:443 -> 127.0.0.1:8001 ret=0xffffffff errno=-1
+[connect 381] 141.101.90.97:443 -> 127.0.0.1:8001 ret=0xffffffff errno=-1
+[connect 381] 141.101.90.98:443 -> 127.0.0.1:8001 ret=0xffffffff errno=-1
+[connect 359] v6:443 -> 127.0.0.1:8001 ret=0xffffffff errno=-1
+[connect 359] v6:443 -> 127.0.0.1:8001 ret=0xffffffff errno=-1
+[connect 386] v6:443 -> 127.0.0.1:8001 ret=0xffffffff errno=-1
+[connect 359] v6:443 -> 127.0.0.1:8001 ret=0xffffffff errno=-1
+[connect 387] 141.101.90.98:443 -> 127.0.0.1:8001 ret=0xffffffff errno=-1
+[connect 359] 141.101.90.96:443 -> 127.0.0.1:8001 ret=0xffffffff errno=-1
+[connect 359] 141.101.90.99:443 -> 127.0.0.1:8001 ret=0xffffffff errno=-1
+[connect 359] 141.101.90.97:443 -> 127.0.0.1:8001 ret=0xffffffff errno=-1
+[connect 359] v6:443 -> 127.0.0.1:8001 ret=0xffffffff errno=-1
+[connect 359] v6:443 -> 127.0.0.1:8001 ret=0xffffffff errno=-1
+[connect 359] v6:443 -> 127.0.0.1:8001 ret=0xffffffff errno=-1
+[connect 359] v6:443 -> 127.0.0.1:8001 ret=0xffffffff errno=-1
+[connect 392] 141.101.90.98:443 -> 127.0.0.1:8001 ret=0xffffffff errno=-1
+[connect 392] 141.101.90.96:443 -> 127.0.0.1:8001 ret=0xffffffff errno=-1
+[connect 392] 141.101.90.99:443 -> 127.0.0.1:8001 ret=0xffffffff errno=-1
+[connect 392] 141.101.90.97:443 -> 127.0.0.1:8001 ret=0xffffffff errno=-1
+[connect 392] v6:443 -> 127.0.0.1:8001 ret=0xffffffff errno=-1
+[connect 392] v6:443 -> 127.0.0.1:8001 ret=0xffffffff errno=-1
+[connect 392] v6:443 -> 127.0.0.1:8001 ret=0xffffffff errno=-1
+[connect 392] v6:443 -> 127.0.0.1:8001 ret=0xffffffff errno=-1
+[connect 392] 141.101.90.98:443 -> 127.0.0.1:8001 ret=0xffffffff errno=-1
+[connect 392] 141.101.90.96:443 -> 127.0.0.1:8001 ret=0xffffffff errno=-1
+[connect 392] 141.101.90.99:443 -> 127.0.0.1:8001 ret=0xffffffff errno=-1
+[connect 392] 141.101.90.97:443 -> 127.0.0.1:8001 ret=0xffffffff errno=-1
+[connect 392] v6:443 -> 127.0.0.1:8001 ret=0xffffffff errno=-1
+[connect 392] v6:443 -> 127.0.0.1:8001 ret=0xffffffff errno=-1
+[connect 392] v6:443 -> 127.0.0.1:8001 ret=0xffffffff errno=-1
+[connect 392] v6:443 -> 127.0.0.1:8001 ret=0xffffffff errno=-1
+[connect 392] 46.137.93.170:443 -> 127.0.0.1:8001 ret=0xffffffff errno=-1
+[connect 392] 52.214.39.180:443 -> 127.0.0.1:8001 ret=0xffffffff errno=-1
+[connect 392] 34.251.166.8:443 -> 127.0.0.1:8001 ret=0xffffffff errno=-1
+[connect 392] v6:443 -> 127.0.0.1:8001 ret=0xffffffff errno=-1
+[connect 392] v6:443 -> 127.0.0.1:8001 ret=0xffffffff errno=-1
+[connect 392] v6:443 -> 127.0.0.1:8001 ret=0xffffffff errno=-1
+[connect 422] 141.101.90.96:443 -> 127.0.0.1:8001 ret=0xffffffff errno=-1
+[connect 422] 141.101.90.99:443 -> 127.0.0.1:8001 ret=0xffffffff errno=-1
+[connect 422] 141.101.90.97:443 -> 127.0.0.1:8001 ret=0xffffffff errno=-1
+[connect 422] 141.101.90.98:443 -> 127.0.0.1:8001 ret=0xffffffff errno=-1
+[connect 422] v6:443 -> 127.0.0.1:8001 ret=0xffffffff errno=-1
+[connect 422] v6:443 -> 127.0.0.1:8001 ret=0xffffffff errno=-1
+[connect 422] v6:443 -> 127.0.0.1:8001 ret=0xffffffff errno=-1
+[connect 422] v6:443 -> 127.0.0.1:8001 ret=0xffffffff errno=-1
+[connect 422] 141.101.90.98:443 -> 127.0.0.1:8001 ret=0xffffffff errno=-1
+[connect 422] 141.101.90.96:443 -> 127.0.0.1:8001 ret=0xffffffff errno=-1
+[connect 422] 141.101.90.97:443 -> 127.0.0.1:8001 ret=0xffffffff errno=-1
+[connect 422] 141.101.90.99:443 -> 127.0.0.1:8001 ret=0xffffffff errno=-1
+[connect 430] v6:443 -> 127.0.0.1:8001 ret=0xffffffff errno=-1
+[connect 430] v6:443 -> 127.0.0.1:8001 ret=0xffffffff errno=-1
+[connect 430] v6:443 -> 127.0.0.1:8001 ret=0xffffffff errno=-1
+[connect 430] v6:443 -> 127.0.0.1:8001 ret=0xffffffff errno=-1
+[connect 5] 141.101.90.96:443 -> 127.0.0.1:8001 ret=0xffffffff errno=-1
+[connect 5] 141.101.90.99:443 -> 127.0.0.1:8001 ret=0xffffffff errno=-1
+[connect 5] 141.101.90.97:443 -> 127.0.0.1:8001 ret=0xffffffff errno=-1
+[connect 5] 141.101.90.98:443 -> 127.0.0.1:8001 ret=0xffffffff errno=-1
+[connect 397] 141.101.90.96:443 -> 127.0.0.1:8001 ret=0xffffffff errno=-1
+[connect 397] 141.101.90.99:443 -> 127.0.0.1:8001 ret=0xffffffff errno=-1
+[connect 397] 141.101.90.97:443 -> 127.0.0.1:8001 ret=0xffffffff errno=-1
+[connect 397] 141.101.90.98:443 -> 127.0.0.1:8001 ret=0xffffffff errno=-1
+[connect 5] v6:443 -> 127.0.0.1:8001 ret=0xffffffff errno=-1
+[connect 5] v6:443 -> 127.0.0.1:8001 ret=0xffffffff errno=-1
+[connect 5] v6:443 -> 127.0.0.1:8001 ret=0xffffffff errno=-1
+[connect 5] v6:443 -> 127.0.0.1:8001 ret=0xffffffff errno=-1
+[connect 5] v6:443 -> 127.0.0.1:8001 ret=0xffffffff errno=-1
+[connect 5] v6:443 -> 127.0.0.1:8001 ret=0xffffffff errno=-1
+[connect 5] v6:443 -> 127.0.0.1:8001 ret=0xffffffff errno=-1
+[connect 5] v6:443 -> 127.0.0.1:8001 ret=0xffffffff errno=-1
+[connect 5] 141.101.90.97:443 -> 127.0.0.1:8001 ret=0xffffffff errno=-1
+[connect 5] 141.101.90.96:443 -> 127.0.0.1:8001 ret=0xffffffff errno=-1
+[connect 5] 141.101.90.98:443 -> 127.0.0.1:8001 ret=0xffffffff errno=-1
+[connect 5] 141.101.90.99:443 -> 127.0.0.1:8001 ret=0xffffffff errno=-1
+[connect 5] v6:443 -> 127.0.0.1:8001 ret=0xffffffff errno=-1
+[connect 5] v6:443 -> 127.0.0.1:8001 ret=0xffffffff errno=-1
+[connect 5] v6:443 -> 127.0.0.1:8001 ret=0xffffffff errno=-1
+[connect 5] v6:443 -> 127.0.0.1:8001 ret=0xffffffff errno=-1
+[connect 5] 141.101.90.98:443 -> 127.0.0.1:8001 ret=0xffffffff errno=-1
+[connect 5] 141.101.90.96:443 -> 127.0.0.1:8001 ret=0xffffffff errno=-1
+[connect 5] 141.101.90.99:443 -> 127.0.0.1:8001 ret=0xffffffff errno=-1
+[connect 5] 141.101.90.97:443 -> 127.0.0.1:8001 ret=0xffffffff errno=-1
+[connect 5] v6:443 -> 127.0.0.1:8001 ret=0xffffffff errno=-1
+[connect 5] v6:443 -> 127.0.0.1:8001 ret=0xffffffff errno=-1
+[connect 5] v6:443 -> 127.0.0.1:8001 ret=0xffffffff errno=-1
+[connect 5] v6:443 -> 127.0.0.1:8001 ret=0xffffffff errno=-1
+[connect 5] 141.101.90.99:443 -> 127.0.0.1:8001 ret=0xffffffff errno=-1
+[connect 5] 141.101.90.98:443 -> 127.0.0.1:8001 ret=0xffffffff errno=-1
+[connect 5] 141.101.90.97:443 -> 127.0.0.1:8001 ret=0xffffffff errno=-1
+[connect 5] 141.101.90.96:443 -> 127.0.0.1:8001 ret=0xffffffff errno=-1
+[connect 5] v6:443 -> 127.0.0.1:8001 ret=0xffffffff errno=-1
+[connect 5] v6:443 -> 127.0.0.1:8001 ret=0xffffffff errno=-1
+[connect 5] v6:443 -> 127.0.0.1:8001 ret=0xffffffff errno=-1
+[connect 5] v6:443 -> 127.0.0.1:8001 ret=0xffffffff errno=-1
+[connect 5] 141.101.90.97:443 -> 127.0.0.1:8001 ret=0xffffffff errno=-1
+[connect 5] 141.101.90.96:443 -> 127.0.0.1:8001 ret=0xffffffff errno=-1
+[connect 5] 141.101.90.98:443 -> 127.0.0.1:8001 ret=0xffffffff errno=-1
+[connect 5] 141.101.90.99:443 -> 127.0.0.1:8001 ret=0xffffffff errno=-1
+[connect 5] v6:443 -> 127.0.0.1:8001 ret=0xffffffff errno=-1
+[connect 5] v6:443 -> 127.0.0.1:8001 ret=0xffffffff errno=-1
+[connect 5] v6:443 -> 127.0.0.1:8001 ret=0xffffffff errno=-1
+[connect 5] v6:443 -> 127.0.0.1:8001 ret=0xffffffff errno=-1
+[connect 5] 141.101.90.96:443 -> 127.0.0.1:8001 ret=0xffffffff errno=-1
+[connect 5] 141.101.90.97:443 -> 127.0.0.1:8001 ret=0xffffffff errno=-1
+[connect 5] 141.101.90.99:443 -> 127.0.0.1:8001 ret=0xffffffff errno=-1
+[connect 5] 141.101.90.98:443 -> 127.0.0.1:8001 ret=0xffffffff errno=-1
+[connect 5] v6:443 -> 127.0.0.1:8001 ret=0xffffffff errno=-1
+[connect 5] v6:443 -> 127.0.0.1:8001 ret=0xffffffff errno=-1
+[connect 5] v6:443 -> 127.0.0.1:8001 ret=0xffffffff errno=-1
+[connect 5] v6:443 -> 127.0.0.1:8001 ret=0xffffffff errno=-1
+[connect 5] 141.101.90.99:443 -> 127.0.0.1:8001 ret=0xffffffff errno=-1
+[connect 5] 141.101.90.97:443 -> 127.0.0.1:8001 ret=0xffffffff errno=-1
+[connect 5] 141.101.90.98:443 -> 127.0.0.1:8001 ret=0xffffffff errno=-1
+[connect 5] 141.101.90.96:443 -> 127.0.0.1:8001 ret=0xffffffff errno=-1
+[connect 5] v6:443 -> 127.0.0.1:8001 ret=0xffffffff errno=-1
+[connect 5] v6:443 -> 127.0.0.1:8001 ret=0xffffffff errno=-1
+[connect 5] v6:443 -> 127.0.0.1:8001 ret=0xffffffff errno=-1
+[connect 5] v6:443 -> 127.0.0.1:8001 ret=0xffffffff errno=-1
+
+Thank you for using Frida!

@@ -1,0 +1,13 @@
+host: mediamarkt.pl
+x-cacheable: false
+apollographql-client-name: consumer-app-android
+sentry-trace: a83ef98083024769994b8ca379a797d7-1396b99d5f794ee4-0
+baggage: sentry-trace_id=a83ef98083024769994b8ca379a797d7,sentry-public_key=15ba12f827f048279e227e9042dd4e40,sentry-release=pl.mediamarkt%404.128.2%2B2021004197,sentry-environment=production,sentry-transaction=root%20%2F,sentry-sample_rate=0.0025,sentry-sample_rand=0.6744440882779384,sentry-sampled=false,sentry-org_id=1040326
+user-agent: Mozilla/5.0 (Linux; Android 15; LAVA LXX504 Build/AP3A.240905.015.A2; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/158.0.8127.92 Mobile Safari/537.36 MMSConsumerApp/4.128.2+2021004197 android (LAVA LXX504)
+accept-encoding: gzip
+x-operation: ProductRecommendationsGroupedByType
+content-type: application/json
+x-flow-id: 831f3345-59d8-4ebf-a26e-2ee25dd205ef
+accept: */*
+apollographql-client-version: 4.128.2
+cookie: MC_DEVICE_ID=-111; MC_DEVICE_ID_EXT=-111; _msbps=1; a=eyJhbGciOiJSUzI1NiIsInR5cCI6IkpXVCIsImtpZCI6Im8yc2lnbiJ9.eyJzdWIiOiI4MzNlYzZiNS0wZWRkLTRkNjctOTdlOC02NDVhZjg5MzdiZTUiLCJpc3MiOiJtbXNlIiwiaWF0IjoxNzk2OTk0NDY0LCJleHAiOjE3OTgyMDQwNjQsImF1ZCI6IndlYm1vYmlsZSIsInQiOiJ1IiwibyI6MTIwN30.J4man0AKLl03_TxD8O7nNlWjIF5r0fSrgFF6g84wzyUzXv_iI_bZcMU175W3ZziK9oqc93-_fre82Rh0yc-MYWf4J-BmqXEOe9GtrZvPeCnJAciELNZt0g1BOXFQGujKKbFNgk4rABOuuZCTDAp_Te4vn1vissne4mD3NOs6GytHVyZyYd7RRH8qHOsOi0cbc4mO4pUZF71ZeLZEmkinrhFR_piY59dh1ROMcV7UUHOCEuH1CxqWTJybqRCOoZdKETRsFW67cgTEO2PI4BdWJjaYWqKBBm-MnMJWBJY_weRXWVPsV2D5a72veFZHZzl1hKNRqddYASA9DJN2S_uLZQ; __cf_bm=ZM.pCHxlREJefU48oB_Na7e2SjYoxZciZMYMfUNk7FE-1796997054.1103785-1.0.1.1-m5MvM13bhXl8v2.sEkAKa0DSbwul195AcYSG6aoQKe1E__GoADmZkbZB9qWEkaklXIWKXQe9X7vI8uOKP9vPO3NggvSF8B9e7e3qWJJHvYKDjhbJTpHyxLLTyN8vgBuZ

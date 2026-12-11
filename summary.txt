@@ -1,0 +1,95 @@
+================================================================================
+ MediaMarkt PL (pl.mediamarkt) — Frida capture summary
+ Date: 2026-12-11  |  Analyst run, 90-minute time box
+ Device: LAVA LXX504 (AGN2DK23IB034356), Android 15, arm64-v8a
+ App: pl.mediamarkt v4.128.2 (2021004197), Flutter/Dart 3.13.7
+ Test account: rscraft-ywh-7c8bdbcc1aa8a7dc@yeswehack.ninja
+ Scope: browsing only. No orders, no payments, no card data touched.
+================================================================================
+
+1. RESULT IN ONE LINE
+--------------------------------------------------------------------------------
+The FULL header set of real MediaMarkt GraphQL requests was recovered (host,
+Apollo client headers, sentry-trace/baggage, user-agent, cookie, x-operation,
+x-flow-id, etc.). It was NOT recovered through mitmproxy: the Flutter/Dart TLS
+stack could not be made to trust the proxy CA. The headers were instead read
+verbatim from the app's own memory with Frida while the app ran normally.
+
+Important: NO Approov-Token header was present on any captured GraphQL request.
+The literal string "Approov-Token" exists in the app's Dart string pool, but the
+requests actually sent to https://mediamarkt.pl/api/v1/graphql did not carry it.
+There is no Approov token to report for these calls.
+
+2. WHAT WORKED
+--------------------------------------------------------------------------------
+- APK merging + Frida Gadget injection via objection (merged.objection.apk),
+  installed on the non-rooted phone; Gadget attaches reliably.
+- Frida 17.31.1 with Gadget; app pauses at splash until attached.
+- Memory scanning with Frida (Memory.scanSync over rw- ranges) recovered the raw
+  HTTP/1.1 request text of 4 GraphQL operations, verbatim, from the Dart heap:
+    ConsentLayer, GetDisplayBasket, GetUserProfile,
+    ProductRecommendationsGroupedByType.
+- GraphQL endpoint confirmed: https://mediamarkt.pl/api/v1/graphql (HTTPS/443,
+  Cloudflare 141.101.90.96-99).
+
+3. WHAT FAILED (all recorded verbatim in frida_log.txt)
+--------------------------------------------------------------------------------
+a) NVISO disable-flutter-tls.js:
+   "[!] libFlutter was found, but ssl_verify_peer_cert could not be located"
+   (Dart 3.13.7 is newer than the script's symbol patterns.)
+b) CA-store redirect (hook access/open/fopen to the mitmproxy CA): hooks loaded
+   but were not hit for the relevant CA paths; TLS stayed untrusted:
+   "Client TLS handshake failed. The client does not trust the proxy's certificate
+    for firestore.googleapis.com (OpenSSL Error([('SSL routines', '',
+    'ssl/tls alert certificate unknown')]))"
+c) connect() redirect to transparent mitmproxy :8001: connects failed inside the
+   app sandbox ("[redir-fail] ... errno=-999"); a direct libc connect test to
+   127.0.0.1:8000/8001 from the app process also returned -1. Zero transparent
+   connections reached mitmproxy.
+d) DNS rewrite (getaddrinfo / android_getaddrinfofornet*): rewrite logged
+   ("[dns-redirect] mediamarkt.pl") but Dart still connected to the original
+   public IPs; first version also threw
+   "[dns-redirect-err] Error: access violation accessing 0x0".
+Consequence: capture.jsonl contains 0 GraphQL flows. Proxy interception was a
+dead end on this Flutter build; memory capture was used instead.
+
+4. CANONICAL FULL HEADER BLOCK (verbatim, one real GraphQL request)
+--------------------------------------------------------------------------------
+GET https://mediamarkt.pl/api/v1/graphql?operationName=GetDisplayBasket HTTP/1.1
+host: mediamarkt.pl
+x-cacheable: false
+apollographql-client-name: consumer-app-android
+sentry-trace: a83ef98083024769994b8ca379a797d7-1396b99d5f794ee4-0
+baggage: sentry-trace_id=a83ef98083024769994b8ca379a797d7,sentry-public_key=15ba12f827f048279e227e9042dd4e40,sentry-release=pl.mediamarkt%404.128.2%2B2021004197,sentry-environment=production,sentry-transaction=root%20%2F,sentry-sample_rate=0.0025,sentry-sample_rand=0.6744440882779384,sentry-sampled=false,sentry-org_id=1040326
+user-agent: Mozilla/5.0 (Linux; Android 15; LAVA LXX504 Build/AP3A.240905.015.A2; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/158.0.8127.92 Mobile Safari/537.36 MMSConsumerApp/4.128.2+2021004197 android (LAVA LXX504)
+accept-encoding: gzip
+x-operation: GetDisplayBasket
+content-type: application/json
+x-flow-id: 831f3345-59d8-4ebf-a26e-2ee25dd205ef
+accept: */*
+apollographql-client-version: 4.128.2
+cookie: MC_DEVICE_ID=-111; MC_DEVICE_ID_EXT=-111; _msbps=1; a=eyJhbGciOiJSUzI1NiIsInR5cCI6IkpXVCIsImtpZCI6Im8yc2lnbiJ9.eyJzdWIiOiI4MzNlYzZiNS0wZWRkLTRkNjctOTdlOC02NDVhZjg5MzdiZTUiLCJpc3MiOiJtbXNlIiwiaWF0IjoxNzk2OTk0NDY0LCJleHAiOjE3OTgyMDQwNjQsImF1ZCI6IndlYm1vYmlsZSIsInQiOiJ1IiwibyI6MTIwN30.J4man0AKLl03_TxD8O7nNlWjIF5r0fSrgFF6g84wzyUzXv_iI_bZcMU175W3ZziK9oqc93-_fre82Rh0yc-MYWf4J-BmqXEOe9GtrZvPeCnJAciELNZt0g1BOXFQGujKKbFNgk4rABOuuZCTDAp_Te4vn1vissne4mD3NOs6GytHVyZyYd7RRH8qHOsOi0cbc4mO4pUZF71ZeLZEmkinrhFR_piY59dh1ROMcV7UUHOCEuH1CxqWTJybqRCOoZdKETRsFW67cgTEO2PI4BdWJjaYWqKBBm-MnMJWBJY_weRXWVPsV2D5a72veFZHZzl1hKNRqddYASA9DJN2S_uLZQ; __cf_bm=ZM.pCHxlREJefU48oB_Na7e2SjYoxZciZMYMfUNk7FE-1796997054.1103785-1.0.1.1-m5MvM13bhXl8v2.sEkAKa0DSbwul195AcYSG6aoQKe1E__GoADmZkbZB9qWEkaklXIWKXQe9X7vI8uOKP9vPO3NggvSF8B9e7e3qWJJHvYKDjhbJTpHyxLLTyN8vgBuZ
+
+Approov-Token: (NOT PRESENT on any captured request)
+
+5. ARTIFACTS
+--------------------------------------------------------------------------------
+graphql_requests.txt  4 GraphQL operations, full verbatim headers + query text
+frida_log.txt         consolidated Frida log, all failure messages verbatim
+all_hosts2.txt        hosts observed, GraphQL host identified
+summary.txt           this file
+capture.jsonl         mitmproxy flow log (0 GraphQL; kept as evidence of failure)
+frida_scan.log        raw memory-scan output (222 hits) used for the extraction
+mitmproxy2.log        proxy log (shows certificate-unknown handshakes)
+screenshots/          baseline, error pages, final state
+merged.objection.apk  patched app installed on the phone
+
+6. CLEANUP (done)
+--------------------------------------------------------------------------------
+- adb shell settings put global http_proxy :0   -> result ":0" (proxy off)
+- adb reverse --remove-all                      -> none left
+- mitmdump stopped (pgrep -x mitmdump -> none)
+- Frida stopped (pgrep -x frida -> none)
+- final screenshot: screenshots/final.png
+HUMAN ACTION REMAINING: uninstall the patched app and reinstall the original
+from the Play Store (package pl.mediamarkt is still the Frida-Gadget build).

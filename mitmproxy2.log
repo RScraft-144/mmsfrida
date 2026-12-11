@@ -1,0 +1,387 @@
+[19:12:11.983] Loading script mms_dump_addon.py
+[19:12:11.984] Loading script sni_route.py
+[19:12:11.984] Transparent Proxy listening at *:8001.
+[19:12:11.985] HTTP(S) proxy listening at *:8000.
+[19:12:14.477][127.0.0.1:45211] client connect
+[19:12:14.506][127.0.0.1:45211] Client TLS handshake failed. The client does not trust the proxy's certificate for o1040326.ingest.us.sentry.io (OpenSSL Error([('SSL routines', '', 'ssl/tls alert certificate unknown')]))
+[19:12:14.507][127.0.0.1:45211] client disconnect
+[19:12:14.528][127.0.0.1:55425] client connect
+[19:12:14.550][127.0.0.1:55425] Client TLS handshake failed. The client does not trust the proxy's certificate for o1040326.ingest.us.sentry.io (OpenSSL Error([('SSL routines', '', 'ssl/tls alert certificate unknown')]))
+[19:12:14.551][127.0.0.1:55425] client disconnect
+[19:12:17.111][127.0.0.1:33601] client connect
+[19:12:17.261][127.0.0.1:45265] client connect
+[19:12:17.280][127.0.0.1:33601] Client TLS handshake failed. The client disconnected during the handshake. If this happens consistently for i.instagram.com, this may indicate that the client does not trust the proxy's certificate.
+[19:12:17.281][127.0.0.1:33601] client disconnect
+[19:12:17.288][127.0.0.1:56239] client connect
+[19:12:17.290][127.0.0.1:41085] client connect
+[19:12:17.291][127.0.0.1:46851] client connect
+[19:12:17.309][127.0.0.1:38763] client connect
+[19:12:17.315][127.0.0.1:49099] client connect
+[19:12:17.320][127.0.0.1:46815] client connect
+[19:12:17.334][127.0.0.1:40763] client connect
+[19:12:17.358][127.0.0.1:41085] Client TLS handshake failed. The client disconnected during the handshake. If this happens consistently for i.instagram.com, this may indicate that the client does not trust the proxy's certificate.
+[19:12:17.359][127.0.0.1:41085] client disconnect
+[19:12:17.365][127.0.0.1:56239] Client TLS handshake failed. The client disconnected during the handshake. If this happens consistently for i.instagram.com, this may indicate that the client does not trust the proxy's certificate.
+[19:12:17.366][127.0.0.1:56239] client disconnect
+[19:12:17.372][127.0.0.1:38763] Client TLS handshake failed. The client disconnected during the handshake. If this happens consistently for i.instagram.com, this may indicate that the client does not trust the proxy's certificate.
+[19:12:17.373][127.0.0.1:38763] client disconnect
+[19:12:17.380][127.0.0.1:45265] Client TLS handshake failed. The client disconnected during the handshake. If this happens consistently for i.instagram.com, this may indicate that the client does not trust the proxy's certificate.
+[19:12:17.381][127.0.0.1:45265] client disconnect
+[19:12:17.394][127.0.0.1:46851] Client TLS handshake failed. The client disconnected during the handshake. If this happens consistently for i.instagram.com, this may indicate that the client does not trust the proxy's certificate.
+[19:12:17.395][127.0.0.1:46851] client disconnect
+[19:12:17.404][127.0.0.1:46815] Client TLS handshake failed. The client disconnected during the handshake. If this happens consistently for i.instagram.com, this may indicate that the client does not trust the proxy's certificate.
+[19:12:17.404][127.0.0.1:46815] client disconnect
+[19:12:17.412][127.0.0.1:49099] Client TLS handshake failed. The client disconnected during the handshake. If this happens consistently for i.instagram.com, this may indicate that the client does not trust the proxy's certificate.
+[19:12:17.413][127.0.0.1:49099] client disconnect
+[19:12:17.433][127.0.0.1:40763] Client TLS handshake failed. The client disconnected during the handshake. If this happens consistently for i.instagram.com, this may indicate that the client does not trust the proxy's certificate.
+[19:12:17.434][127.0.0.1:40763] client disconnect
+[19:12:17.553][127.0.0.1:51579] client connect
+[19:12:17.568][127.0.0.1:51579] Client TLS handshake failed. The client does not trust the proxy's certificate for firebaseinstallations.googleapis.com (OpenSSL Error([('SSL routines', '', 'ssl/tls alert certificate unknown')]))
+[19:12:17.569][127.0.0.1:51579] client disconnect
+[19:12:18.456][127.0.0.1:37145] client connect
+[19:12:18.468][127.0.0.1:37145] Client TLS handshake failed. The client does not trust the proxy's certificate for android.apis.google.com (OpenSSL Error([('SSL routines', '', 'ssl/tls alert certificate unknown')]))
+[19:12:18.469][127.0.0.1:37145] client disconnect
+[19:12:19.491][127.0.0.1:39545] client connect
+[19:12:19.508][127.0.0.1:39545] Client TLS handshake failed. The client disconnected during the handshake. If this happens consistently for i.instagram.com, this may indicate that the client does not trust the proxy's certificate.
+[19:12:19.509][127.0.0.1:39545] client disconnect
+[19:12:20.294][127.0.0.1:38035] client connect
+[19:12:20.316][127.0.0.1:38035] Client TLS handshake failed. The client disconnected during the handshake. If this happens consistently for i.instagram.com, this may indicate that the client does not trust the proxy's certificate.
+[19:12:20.317][127.0.0.1:38035] client disconnect
+[19:12:20.318][127.0.0.1:35557] client connect
+[19:12:20.319][127.0.0.1:51205] client connect
+[19:12:20.341][127.0.0.1:35557] Client TLS handshake failed. The client disconnected during the handshake. If this happens consistently for scontent.cdninstagram.com, this may indicate that the client does not trust the proxy's certificate.
+[19:12:20.342][127.0.0.1:35557] client disconnect
+[19:12:20.349][127.0.0.1:51205] Client TLS handshake failed. The client disconnected during the handshake. If this happens consistently for scontent-fallback.cdninstagram.com, this may indicate that the client does not trust the proxy's certificate.
+[19:12:20.350][127.0.0.1:51205] client disconnect
+[19:12:20.355][127.0.0.1:60405] client connect
+[19:12:20.376][127.0.0.1:60405] Client TLS handshake failed. The client disconnected during the handshake. If this happens consistently for instagram.fixm4-1.fna.fbcdn.net, this may indicate that the client does not trust the proxy's certificate.
+[19:12:20.377][127.0.0.1:60405] client disconnect
+[19:12:20.391][127.0.0.1:35069] client connect
+[19:12:20.411][127.0.0.1:35069] Client TLS handshake failed. The client disconnected during the handshake. If this happens consistently for instagram.fixm4-3.fna.fbcdn.net, this may indicate that the client does not trust the proxy's certificate.
+[19:12:20.412][127.0.0.1:35069] client disconnect
+[19:12:20.481][127.0.0.1:37281] client connect
+[19:12:20.515][127.0.0.1:35885] client connect
+[19:12:20.572][127.0.0.1:35885] Client TLS handshake failed. The client disconnected during the handshake. If this happens consistently for i.instagram.com, this may indicate that the client does not trust the proxy's certificate.
+[19:12:20.573][127.0.0.1:35885] client disconnect
+[19:12:20.735][127.0.0.1:35705] client connect
+[19:12:22.103][127.0.0.1:45537] client connect
+[19:12:22.126][127.0.0.1:45537] Client TLS handshake failed. The client disconnected during the handshake. If this happens consistently for i.instagram.com, this may indicate that the client does not trust the proxy's certificate.
+[19:12:22.127][127.0.0.1:45537] client disconnect
+[19:12:22.185][127.0.0.1:51391] client connect
+[19:12:22.205][127.0.0.1:51391] Client TLS handshake failed. The client disconnected during the handshake. If this happens consistently for graph.instagram.com, this may indicate that the client does not trust the proxy's certificate.
+[19:12:22.205][127.0.0.1:51391] client disconnect
+[19:12:22.980][127.0.0.1:44897] client connect
+[19:12:23.004][127.0.0.1:44897] Client TLS handshake failed. The client disconnected during the handshake. If this happens consistently for i.instagram.com, this may indicate that the client does not trust the proxy's certificate.
+[19:12:23.005][127.0.0.1:44897] client disconnect
+[19:12:24.096][127.0.0.1:51785] client connect
+[19:12:24.128][127.0.0.1:51785] Client TLS handshake failed. The client disconnected during the handshake. If this happens consistently for graph.instagram.com, this may indicate that the client does not trust the proxy's certificate.
+[19:12:24.129][127.0.0.1:51785] client disconnect
+[19:12:25.930][127.0.0.1:52189] client connect
+[19:12:25.947][127.0.0.1:52189] Client TLS handshake failed. The client disconnected during the handshake. If this happens consistently for graph.instagram.com, this may indicate that the client does not trust the proxy's certificate.
+[19:12:25.947][127.0.0.1:52189] client disconnect
+[19:12:30.968][127.0.0.1:59431] client connect
+[19:12:31.004][127.0.0.1:59431] Client TLS handshake failed. The client disconnected during the handshake. If this happens consistently for graph.instagram.com, this may indicate that the client does not trust the proxy's certificate.
+[19:12:31.005][127.0.0.1:59431] client disconnect
+[19:12:32.075][127.0.0.1:55163] client connect
+[19:12:32.103][127.0.0.1:55163] Client TLS handshake failed. The client disconnected during the handshake. If this happens consistently for graph.facebook.com, this may indicate that the client does not trust the proxy's certificate.
+[19:12:32.103][127.0.0.1:55163] client disconnect
+[19:12:34.051][127.0.0.1:53211] client connect
+[19:12:34.088][127.0.0.1:53211] Client TLS handshake failed. The client disconnected during the handshake. If this happens consistently for media.fmaa2-1.fna.whatsapp.net, this may indicate that the client does not trust the proxy's certificate.
+[19:12:34.088][127.0.0.1:53211] client disconnect
+[19:12:35.097][127.0.0.1:53247] client connect
+[19:12:35.120][127.0.0.1:53247] Client TLS handshake failed. The client disconnected during the handshake. If this happens consistently for media.fmaa2-1.fna.whatsapp.net, this may indicate that the client does not trust the proxy's certificate.
+[19:12:35.121][127.0.0.1:53247] client disconnect
+[19:12:35.745][127.0.0.1:46583] client connect
+[19:12:35.746][127.0.0.1:53177] client connect
+[19:12:36.128][127.0.0.1:53055] client connect
+[19:12:36.153][127.0.0.1:53055] Client TLS handshake failed. The client disconnected during the handshake. If this happens consistently for media-maa5-2.cdn.whatsapp.net, this may indicate that the client does not trust the proxy's certificate.
+[19:12:36.154][127.0.0.1:53055] client disconnect
+[19:12:37.161][127.0.0.1:48925] client connect
+[19:12:37.184][127.0.0.1:48925] Client TLS handshake failed. The client disconnected during the handshake. If this happens consistently for mmg.whatsapp.net, this may indicate that the client does not trust the proxy's certificate.
+[19:12:37.185][127.0.0.1:48925] client disconnect
+[19:12:37.898][127.0.0.1:38724] client connect
+[19:12:37.900][127.0.0.1:38724] server connection to 127.0.0.1:8000 killed before connect: Request destination unknown. Unable to figure out where this request should be forwarded to.
+127.0.0.1:38724: GET http://127.0.0.1:8000/health
+ << Connection killed: Request destination unknown. Unable to figure out where this request should be forwarded to.
+[19:12:37.901][127.0.0.1:38724] client disconnect
+[19:12:38.098][127.0.0.1:37915] client connect
+[19:12:38.116][127.0.0.1:37915] Client TLS handshake failed. The client disconnected during the handshake. If this happens consistently for graph.instagram.com, this may indicate that the client does not trust the proxy's certificate.
+[19:12:38.117][127.0.0.1:37915] client disconnect
+[19:12:38.788][127.0.0.1:55475] client connect
+[19:12:38.810][127.0.0.1:55475] Client TLS handshake failed. The client disconnected during the handshake. If this happens consistently for mmg-fallback.whatsapp.net, this may indicate that the client does not trust the proxy's certificate.
+[19:12:38.811][127.0.0.1:55475] client disconnect
+[19:12:40.971][127.0.0.1:37017] client connect
+[19:12:40.986][127.0.0.1:37017] Client TLS handshake failed. The client does not trust the proxy's certificate for 57.144.57.32:443 (OpenSSL Error([('SSL routines', '', 'ssl/tls alert certificate unknown')]))
+[19:12:40.987][127.0.0.1:37017] client disconnect
+[19:12:41.640][127.0.0.1:51917] client connect
+[19:12:41.652][127.0.0.1:51917] Client TLS handshake failed. The client does not trust the proxy's certificate for 57.144.53.32:443 (OpenSSL Error([('SSL routines', '', 'ssl/tls alert certificate unknown')]))
+[19:12:41.653][127.0.0.1:51917] client disconnect
+[19:12:50.757][127.0.0.1:41647] client connect
+[19:12:50.758][127.0.0.1:33377] client connect
+[19:12:51.944][127.0.0.1:46487] client connect
+[19:12:51.967][127.0.0.1:46487] Client TLS handshake failed. The client disconnected during the handshake. If this happens consistently for graph-fallback.instagram.com, this may indicate that the client does not trust the proxy's certificate.
+[19:12:51.968][127.0.0.1:46487] client disconnect
+[19:13:05.770][127.0.0.1:55073] client connect
+[19:13:05.771][127.0.0.1:45243] client connect
+[19:13:07.903][127.0.0.1:40870] client connect
+[19:13:07.905][127.0.0.1:40870] server connection to 127.0.0.1:8000 killed before connect: Request destination unknown. Unable to figure out where this request should be forwarded to.
+127.0.0.1:40870: GET http://127.0.0.1:8000/health
+ << Connection killed: Request destination unknown. Unable to figure out where this request should be forwarded to.
+[19:13:07.907][127.0.0.1:40870] client disconnect
+[19:13:16.681][127.0.0.1:42075] client connect
+[19:13:16.703][127.0.0.1:42075] Client TLS handshake failed. The client disconnected during the handshake. If this happens consistently for graph-fallback.instagram.com, this may indicate that the client does not trust the proxy's certificate.
+[19:13:16.704][127.0.0.1:42075] client disconnect
+[19:13:17.210][127.0.0.1:57251] client connect
+[19:13:17.232][127.0.0.1:57251] Client TLS handshake failed. The client disconnected during the handshake. If this happens consistently for i.instagram.com, this may indicate that the client does not trust the proxy's certificate.
+[19:13:17.233][127.0.0.1:57251] client disconnect
+[19:13:20.784][127.0.0.1:35195] client connect
+[19:13:20.786][127.0.0.1:45919] client connect
+[19:13:35.793][127.0.0.1:42267] client connect
+[19:13:35.801][127.0.0.1:47323] client connect
+[19:13:37.908][127.0.0.1:57226] client connect
+[19:13:37.910][127.0.0.1:57226] server connection to 127.0.0.1:8000 killed before connect: Request destination unknown. Unable to figure out where this request should be forwarded to.
+127.0.0.1:57226: GET http://127.0.0.1:8000/health
+ << Connection killed: Request destination unknown. Unable to figure out where this request should be forwarded to.
+[19:13:37.912][127.0.0.1:57226] client disconnect
+[19:13:38.343][127.0.0.1:41647] Client TLS handshake failed. The client does not trust the proxy's certificate for firestore.googleapis.com (OpenSSL Error([('SSL routines', '', 'ssl/tls alert certificate unknown')]))
+[19:13:38.344][127.0.0.1:41647] client disconnect
+[19:13:38.345][127.0.0.1:46583] Client TLS handshake failed. The client does not trust the proxy's certificate for firestore.googleapis.com (OpenSSL Error([('SSL routines', '', 'ssl/tls alert certificate unknown')]))
+[19:13:38.346][127.0.0.1:46583] client disconnect
+[19:13:38.352][127.0.0.1:33377] Client TLS handshake failed. The client does not trust the proxy's certificate for firestore.googleapis.com (OpenSSL Error([('SSL routines', '', 'ssl/tls alert certificate unknown')]))
+[19:13:38.352][127.0.0.1:47323] Client TLS handshake failed. The client does not trust the proxy's certificate for firestore.googleapis.com (OpenSSL Error([('SSL routines', '', 'ssl/tls alert certificate unknown')]))
+[19:13:38.353][127.0.0.1:35195] Client TLS handshake failed. The client does not trust the proxy's certificate for firestore.googleapis.com (OpenSSL Error([('SSL routines', '', 'ssl/tls alert certificate unknown')]))
+[19:13:38.353][127.0.0.1:45243] Client TLS handshake failed. The client does not trust the proxy's certificate for firestore.googleapis.com (OpenSSL Error([('SSL routines', '', 'ssl/tls alert certificate unknown')]))
+[19:13:38.353][127.0.0.1:33377] client disconnect
+[19:13:38.354][127.0.0.1:47323] client disconnect
+[19:13:38.354][127.0.0.1:45243] client disconnect
+[19:13:38.355][127.0.0.1:35195] client disconnect
+[19:13:38.355][127.0.0.1:45919] Client TLS handshake failed. The client does not trust the proxy's certificate for firestore.googleapis.com (OpenSSL Error([('SSL routines', '', 'ssl/tls alert certificate unknown')]))
+[19:13:38.355][127.0.0.1:37281] Client TLS handshake failed. The client does not trust the proxy's certificate for o1040326.ingest.us.sentry.io (OpenSSL Error([('SSL routines', '', 'ssl/tls alert certificate unknown')]))
+[19:13:38.356][127.0.0.1:45919] client disconnect
+[19:13:38.356][127.0.0.1:35705] Client TLS handshake failed. The client does not trust the proxy's certificate for firestore.googleapis.com (OpenSSL Error([('SSL routines', '', 'ssl/tls alert certificate unknown')]))
+[19:13:38.357][127.0.0.1:37281] client disconnect
+[19:13:38.357][127.0.0.1:35705] client disconnect
+[19:13:38.358][127.0.0.1:48917] client connect
+[19:13:38.359][127.0.0.1:55073] Client TLS handshake failed. The client does not trust the proxy's certificate for firestore.googleapis.com (OpenSSL Error([('SSL routines', '', 'ssl/tls alert certificate unknown')]))
+[19:13:38.360][127.0.0.1:53177] Client TLS handshake failed. The client does not trust the proxy's certificate for firestore.googleapis.com (OpenSSL Error([('SSL routines', '', 'ssl/tls alert certificate unknown')]))
+[19:13:38.361][127.0.0.1:42267] Client TLS handshake failed. The client does not trust the proxy's certificate for firestore.googleapis.com (OpenSSL Error([('SSL routines', '', 'ssl/tls alert certificate unknown')]))
+[19:13:38.362][127.0.0.1:55073] client disconnect
+[19:13:38.362][127.0.0.1:53177] client disconnect
+[19:13:38.363][127.0.0.1:42267] client disconnect
+[19:13:38.364][127.0.0.1:35803] client connect
+[19:13:38.372][127.0.0.1:48917] Client TLS handshake failed. The client does not trust the proxy's certificate for firestore.googleapis.com (OpenSSL Error([('SSL routines', '', 'ssl/tls alert certificate unknown')]))
+[19:13:38.373][127.0.0.1:48917] client disconnect
+[19:13:38.376][127.0.0.1:35803] Client TLS handshake failed. The client does not trust the proxy's certificate for firestore.googleapis.com (OpenSSL Error([('SSL routines', '', 'ssl/tls alert certificate unknown')]))
+[19:13:38.377][127.0.0.1:35803] client disconnect
+[19:13:40.647][127.0.0.1:47553] client connect
+[19:13:40.667][127.0.0.1:47553] Client TLS handshake failed. The client does not trust the proxy's certificate for firebaseinstallations.googleapis.com (OpenSSL Error([('SSL routines', '', 'ssl/tls alert certificate unknown')]))
+[19:13:40.668][127.0.0.1:47553] client disconnect
+[19:13:43.525][127.0.0.1:45821] client connect
+[19:13:43.535][127.0.0.1:45821] Client TLS handshake failed. The client does not trust the proxy's certificate for o1040326.ingest.us.sentry.io (OpenSSL Error([('SSL routines', '', 'ssl/tls alert certificate unknown')]))
+[19:13:43.535][127.0.0.1:45821] client disconnect
+[19:13:44.777][127.0.0.1:36649] client connect
+[19:13:44.792][127.0.0.1:36649] Client TLS handshake failed. The client does not trust the proxy's certificate for android.apis.google.com (OpenSSL Error([('SSL routines', '', 'ssl/tls alert certificate unknown')]))
+[19:13:44.793][127.0.0.1:36649] client disconnect
+[19:13:44.884][127.0.0.1:42719] client connect
+[19:13:44.885][127.0.0.1:38167] client connect
+[19:13:44.894][127.0.0.1:42719] Client TLS handshake failed. The client does not trust the proxy's certificate for firestore.googleapis.com (OpenSSL Error([('SSL routines', '', 'ssl/tls alert certificate unknown')]))
+[19:13:44.894][127.0.0.1:42719] client disconnect
+[19:13:44.895][127.0.0.1:38167] Client TLS handshake failed. The client does not trust the proxy's certificate for firestore.googleapis.com (OpenSSL Error([('SSL routines', '', 'ssl/tls alert certificate unknown')]))
+[19:13:44.895][127.0.0.1:38167] client disconnect
+[19:13:45.804][127.0.0.1:34751] client connect
+[19:13:45.819][127.0.0.1:34751] Client TLS handshake failed. The client does not trust the proxy's certificate for firestore.googleapis.com (OpenSSL Error([('SSL routines', '', 'ssl/tls alert certificate unknown')]))
+[19:13:45.819][127.0.0.1:34751] client disconnect
+[19:13:45.997][127.0.0.1:55783] client connect
+[19:13:46.015][127.0.0.1:55783] Client TLS handshake failed. The client does not trust the proxy's certificate for firestore.googleapis.com (OpenSSL Error([('SSL routines', '', 'ssl/tls alert certificate unknown')]))
+[19:13:46.015][127.0.0.1:55783] client disconnect
+[19:13:47.560][127.0.0.1:40215] client connect
+[19:13:47.578][127.0.0.1:40215] Client TLS handshake failed. The client does not trust the proxy's certificate for firestore.googleapis.com (OpenSSL Error([('SSL routines', '', 'ssl/tls alert certificate unknown')]))
+[19:13:47.579][127.0.0.1:40215] client disconnect
+[19:13:47.580][127.0.0.1:57027] client connect
+[19:13:47.595][127.0.0.1:57027] Client TLS handshake failed. The client does not trust the proxy's certificate for firestore.googleapis.com (OpenSSL Error([('SSL routines', '', 'ssl/tls alert certificate unknown')]))
+[19:13:47.596][127.0.0.1:57027] client disconnect
+[19:13:50.072][127.0.0.1:52137] client connect
+[19:13:50.087][127.0.0.1:52137] Client TLS handshake failed. The client does not trust the proxy's certificate for firestore.googleapis.com (OpenSSL Error([('SSL routines', '', 'ssl/tls alert certificate unknown')]))
+[19:13:50.088][127.0.0.1:52137] client disconnect
+[19:13:54.835][127.0.0.1:57065] client connect
+[19:13:54.849][127.0.0.1:57065] Client TLS handshake failed. The client does not trust the proxy's certificate for firestore.googleapis.com (OpenSSL Error([('SSL routines', '', 'ssl/tls alert certificate unknown')]))
+[19:13:54.850][127.0.0.1:57065] client disconnect
+[19:14:00.177][127.0.0.1:38783] client connect
+[19:14:00.192][127.0.0.1:38783] Client TLS handshake failed. The client does not trust the proxy's certificate for firestore.googleapis.com (OpenSSL Error([('SSL routines', '', 'ssl/tls alert certificate unknown')]))
+[19:14:00.193][127.0.0.1:38783] client disconnect
+[19:14:05.834][127.0.0.1:56171] client connect
+[19:14:05.881][127.0.0.1:56171] Client TLS handshake failed. The client disconnected during the handshake. If this happens consistently for graph-fallback.instagram.com, this may indicate that the client does not trust the proxy's certificate.
+[19:14:05.882][127.0.0.1:56171] client disconnect
+[19:14:07.913][127.0.0.1:46334] client connect
+[19:14:07.915][127.0.0.1:46334] server connection to 127.0.0.1:8000 killed before connect: Request destination unknown. Unable to figure out where this request should be forwarded to.
+127.0.0.1:46334: GET http://127.0.0.1:8000/health
+ << Connection killed: Request destination unknown. Unable to figure out where this request should be forwarded to.
+[19:14:07.916][127.0.0.1:46334] client disconnect
+[19:14:08.889][127.0.0.1:60781] client connect
+[19:14:08.902][127.0.0.1:60781] Client TLS handshake failed. The client does not trust the proxy's certificate for firestore.googleapis.com (OpenSSL Error([('SSL routines', '', 'ssl/tls alert certificate unknown')]))
+[19:14:08.903][127.0.0.1:60781] client disconnect
+[19:14:17.559][127.0.0.1:32953] client connect
+[19:14:17.605][127.0.0.1:32953] Client TLS handshake failed. The client disconnected during the handshake. If this happens consistently for graph-fallback.instagram.com, this may indicate that the client does not trust the proxy's certificate.
+[19:14:17.605][127.0.0.1:32953] client disconnect
+[19:14:28.881][127.0.0.1:38463] client connect
+[19:14:28.906][127.0.0.1:38463] Client TLS handshake failed. The client does not trust the proxy's certificate for firestore.googleapis.com (OpenSSL Error([('SSL routines', '', 'ssl/tls alert certificate unknown')]))
+[19:14:28.907][127.0.0.1:38463] client disconnect
+[19:14:37.918][127.0.0.1:38112] client connect
+[19:14:37.920][127.0.0.1:38112] server connection to 127.0.0.1:8000 killed before connect: Request destination unknown. Unable to figure out where this request should be forwarded to.
+127.0.0.1:38112: GET http://127.0.0.1:8000/health
+ << Connection killed: Request destination unknown. Unable to figure out where this request should be forwarded to.
+[19:14:37.921][127.0.0.1:38112] client disconnect
+[19:14:52.052][127.0.0.1:49351] client connect
+[19:14:52.069][127.0.0.1:49351] Client TLS handshake failed. The client does not trust the proxy's certificate for android.googleapis.com (OpenSSL Error([('SSL routines', '', 'ssl/tls alert certificate unknown')]))
+[19:14:52.070][127.0.0.1:49351] client disconnect
+[19:14:54.139][127.0.0.1:34511] client connect
+[19:14:54.160][127.0.0.1:34511] Client TLS handshake failed. The client does not trust the proxy's certificate for firestore.googleapis.com (OpenSSL Error([('SSL routines', '', 'ssl/tls alert certificate unknown')]))
+[19:14:54.161][127.0.0.1:34511] client disconnect
+[19:15:00.950][127.0.0.1:35915] client connect
+[19:15:00.980][127.0.0.1:35915] Client TLS handshake failed. The client does not trust the proxy's certificate for clients4.google.com (OpenSSL Error([('SSL routines', '', 'ssl/tls alert certificate unknown')]))
+[19:15:00.981][127.0.0.1:35915] client disconnect
+[19:15:07.924][127.0.0.1:56280] client connect
+[19:15:07.926][127.0.0.1:56280] server connection to 127.0.0.1:8000 killed before connect: Request destination unknown. Unable to figure out where this request should be forwarded to.
+127.0.0.1:56280: GET http://127.0.0.1:8000/health
+ << Connection killed: Request destination unknown. Unable to figure out where this request should be forwarded to.
+[19:15:07.927][127.0.0.1:56280] client disconnect
+[19:15:20.300][127.0.0.1:36187] client connect
+[19:15:20.321][127.0.0.1:36187] Client TLS handshake failed. The client disconnected during the handshake. If this happens consistently for i.instagram.com, this may indicate that the client does not trust the proxy's certificate.
+[19:15:20.321][127.0.0.1:36187] client disconnect
+[19:15:20.325][127.0.0.1:52411] client connect
+[19:15:20.332][127.0.0.1:47435] client connect
+[19:15:20.378][127.0.0.1:52411] Client TLS handshake failed. The client disconnected during the handshake. If this happens consistently for scontent.cdninstagram.com, this may indicate that the client does not trust the proxy's certificate.
+[19:15:20.379][127.0.0.1:52411] client disconnect
+[19:15:20.387][127.0.0.1:47435] Client TLS handshake failed. The client disconnected during the handshake. If this happens consistently for scontent-fallback.cdninstagram.com, this may indicate that the client does not trust the proxy's certificate.
+[19:15:20.388][127.0.0.1:47435] client disconnect
+[19:15:37.929][127.0.0.1:54046] client connect
+[19:15:37.931][127.0.0.1:54046] server connection to 127.0.0.1:8000 killed before connect: Request destination unknown. Unable to figure out where this request should be forwarded to.
+127.0.0.1:54046: GET http://127.0.0.1:8000/health
+ << Connection killed: Request destination unknown. Unable to figure out where this request should be forwarded to.
+[19:15:37.932][127.0.0.1:54046] client disconnect
+[19:16:07.934][127.0.0.1:46018] client connect
+[19:16:07.936][127.0.0.1:46018] server connection to 127.0.0.1:8000 killed before connect: Request destination unknown. Unable to figure out where this request should be forwarded to.
+127.0.0.1:46018: GET http://127.0.0.1:8000/health
+ << Connection killed: Request destination unknown. Unable to figure out where this request should be forwarded to.
+[19:16:07.937][127.0.0.1:46018] client disconnect
+[19:16:37.938][127.0.0.1:46604] client connect
+[19:16:37.940][127.0.0.1:46604] server connection to 127.0.0.1:8000 killed before connect: Request destination unknown. Unable to figure out where this request should be forwarded to.
+127.0.0.1:46604: GET http://127.0.0.1:8000/health
+ << Connection killed: Request destination unknown. Unable to figure out where this request should be forwarded to.
+[19:16:37.941][127.0.0.1:46604] client disconnect
+[19:17:07.943][127.0.0.1:56086] client connect
+[19:17:07.945][127.0.0.1:56086] server connection to 127.0.0.1:8000 killed before connect: Request destination unknown. Unable to figure out where this request should be forwarded to.
+127.0.0.1:56086: GET http://127.0.0.1:8000/health
+ << Connection killed: Request destination unknown. Unable to figure out where this request should be forwarded to.
+[19:17:07.946][127.0.0.1:56086] client disconnect
+[19:17:37.947][127.0.0.1:54522] client connect
+[19:17:37.949][127.0.0.1:54522] server connection to 127.0.0.1:8000 killed before connect: Request destination unknown. Unable to figure out where this request should be forwarded to.
+127.0.0.1:54522: GET http://127.0.0.1:8000/health
+ << Connection killed: Request destination unknown. Unable to figure out where this request should be forwarded to.
+[19:17:37.950][127.0.0.1:54522] client disconnect
+[19:18:07.952][127.0.0.1:58424] client connect
+[19:18:07.954][127.0.0.1:58424] server connection to 127.0.0.1:8000 killed before connect: Request destination unknown. Unable to figure out where this request should be forwarded to.
+127.0.0.1:58424: GET http://127.0.0.1:8000/health
+ << Connection killed: Request destination unknown. Unable to figure out where this request should be forwarded to.
+[19:18:07.955][127.0.0.1:58424] client disconnect
+[19:18:37.957][127.0.0.1:36052] client connect
+[19:18:37.959][127.0.0.1:36052] server connection to 127.0.0.1:8000 killed before connect: Request destination unknown. Unable to figure out where this request should be forwarded to.
+127.0.0.1:36052: GET http://127.0.0.1:8000/health
+ << Connection killed: Request destination unknown. Unable to figure out where this request should be forwarded to.
+[19:18:37.960][127.0.0.1:36052] client disconnect
+[19:19:07.962][127.0.0.1:43948] client connect
+[19:19:07.964][127.0.0.1:43948] server connection to 127.0.0.1:8000 killed before connect: Request destination unknown. Unable to figure out where this request should be forwarded to.
+127.0.0.1:43948: GET http://127.0.0.1:8000/health
+ << Connection killed: Request destination unknown. Unable to figure out where this request should be forwarded to.
+[19:19:07.965][127.0.0.1:43948] client disconnect
+[19:19:37.966][127.0.0.1:40298] client connect
+[19:19:37.968][127.0.0.1:40298] server connection to 127.0.0.1:8000 killed before connect: Request destination unknown. Unable to figure out where this request should be forwarded to.
+127.0.0.1:40298: GET http://127.0.0.1:8000/health
+ << Connection killed: Request destination unknown. Unable to figure out where this request should be forwarded to.
+[19:19:37.969][127.0.0.1:40298] client disconnect
+[19:20:07.971][127.0.0.1:60134] client connect
+[19:20:07.973][127.0.0.1:60134] server connection to 127.0.0.1:8000 killed before connect: Request destination unknown. Unable to figure out where this request should be forwarded to.
+127.0.0.1:60134: GET http://127.0.0.1:8000/health
+ << Connection killed: Request destination unknown. Unable to figure out where this request should be forwarded to.
+[19:20:07.975][127.0.0.1:60134] client disconnect
+[19:20:37.976][127.0.0.1:37430] client connect
+[19:20:37.978][127.0.0.1:37430] server connection to 127.0.0.1:8000 killed before connect: Request destination unknown. Unable to figure out where this request should be forwarded to.
+127.0.0.1:37430: GET http://127.0.0.1:8000/health
+ << Connection killed: Request destination unknown. Unable to figure out where this request should be forwarded to.
+[19:20:37.980][127.0.0.1:37430] client disconnect
+[19:21:02.624][127.0.0.1:44449] client connect
+[19:21:02.627][127.0.0.1:40035] client connect
+[19:21:02.679][127.0.0.1:40035] Client TLS handshake failed. The client disconnected during the handshake. If this happens consistently for graph.facebook.com, this may indicate that the client does not trust the proxy's certificate.
+[19:21:02.680][127.0.0.1:40035] client disconnect
+[19:21:02.690][127.0.0.1:44449] Client TLS handshake failed. The client disconnected during the handshake. If this happens consistently for i.instagram.com, this may indicate that the client does not trust the proxy's certificate.
+[19:21:02.690][127.0.0.1:44449] client disconnect
+[19:21:07.982][127.0.0.1:43524] client connect
+[19:21:07.984][127.0.0.1:43524] server connection to 127.0.0.1:8000 killed before connect: Request destination unknown. Unable to figure out where this request should be forwarded to.
+127.0.0.1:43524: GET http://127.0.0.1:8000/health
+ << Connection killed: Request destination unknown. Unable to figure out where this request should be forwarded to.
+[19:21:07.985][127.0.0.1:43524] client disconnect
+[19:21:37.987][127.0.0.1:37062] client connect
+[19:21:37.989][127.0.0.1:37062] server connection to 127.0.0.1:8000 killed before connect: Request destination unknown. Unable to figure out where this request should be forwarded to.
+127.0.0.1:37062: GET http://127.0.0.1:8000/health
+ << Connection killed: Request destination unknown. Unable to figure out where this request should be forwarded to.
+[19:21:37.990][127.0.0.1:37062] client disconnect
+[19:22:07.992][127.0.0.1:38174] client connect
+[19:22:07.993][127.0.0.1:38174] server connection to 127.0.0.1:8000 killed before connect: Request destination unknown. Unable to figure out where this request should be forwarded to.
+127.0.0.1:38174: GET http://127.0.0.1:8000/health
+ << Connection killed: Request destination unknown. Unable to figure out where this request should be forwarded to.
+[19:22:07.994][127.0.0.1:38174] client disconnect
+[19:22:37.996][127.0.0.1:35484] client connect
+[19:22:37.998][127.0.0.1:35484] server connection to 127.0.0.1:8000 killed before connect: Request destination unknown. Unable to figure out where this request should be forwarded to.
+127.0.0.1:35484: GET http://127.0.0.1:8000/health
+ << Connection killed: Request destination unknown. Unable to figure out where this request should be forwarded to.
+[19:22:38.000][127.0.0.1:35484] client disconnect
+[19:23:08.001][127.0.0.1:57202] client connect
+[19:23:08.003][127.0.0.1:57202] server connection to 127.0.0.1:8000 killed before connect: Request destination unknown. Unable to figure out where this request should be forwarded to.
+127.0.0.1:57202: GET http://127.0.0.1:8000/health
+ << Connection killed: Request destination unknown. Unable to figure out where this request should be forwarded to.
+[19:23:08.005][127.0.0.1:57202] client disconnect
+[19:23:38.006][127.0.0.1:53698] client connect
+[19:23:38.009][127.0.0.1:53698] server connection to 127.0.0.1:8000 killed before connect: Request destination unknown. Unable to figure out where this request should be forwarded to.
+127.0.0.1:53698: GET http://127.0.0.1:8000/health
+ << Connection killed: Request destination unknown. Unable to figure out where this request should be forwarded to.
+[19:23:38.010][127.0.0.1:53698] client disconnect
+[19:24:08.012][127.0.0.1:44968] client connect
+[19:24:08.014][127.0.0.1:44968] server connection to 127.0.0.1:8000 killed before connect: Request destination unknown. Unable to figure out where this request should be forwarded to.
+127.0.0.1:44968: GET http://127.0.0.1:8000/health
+ << Connection killed: Request destination unknown. Unable to figure out where this request should be forwarded to.
+[19:24:08.015][127.0.0.1:44968] client disconnect
+[19:24:38.017][127.0.0.1:52220] client connect
+[19:24:38.019][127.0.0.1:52220] server connection to 127.0.0.1:8000 killed before connect: Request destination unknown. Unable to figure out where this request should be forwarded to.
+127.0.0.1:52220: GET http://127.0.0.1:8000/health
+ << Connection killed: Request destination unknown. Unable to figure out where this request should be forwarded to.
+[19:24:38.020][127.0.0.1:52220] client disconnect
+[19:25:08.022][127.0.0.1:47966] client connect
+[19:25:08.023][127.0.0.1:47966] server connection to 127.0.0.1:8000 killed before connect: Request destination unknown. Unable to figure out where this request should be forwarded to.
+127.0.0.1:47966: GET http://127.0.0.1:8000/health
+ << Connection killed: Request destination unknown. Unable to figure out where this request should be forwarded to.
+[19:25:08.025][127.0.0.1:47966] client disconnect
+[19:25:38.026][127.0.0.1:60624] client connect
+[19:25:38.028][127.0.0.1:60624] server connection to 127.0.0.1:8000 killed before connect: Request destination unknown. Unable to figure out where this request should be forwarded to.
+127.0.0.1:60624: GET http://127.0.0.1:8000/health
+ << Connection killed: Request destination unknown. Unable to figure out where this request should be forwarded to.
+[19:25:38.030][127.0.0.1:60624] client disconnect
+[19:26:08.031][127.0.0.1:57730] client connect
+[19:26:08.033][127.0.0.1:57730] server connection to 127.0.0.1:8000 killed before connect: Request destination unknown. Unable to figure out where this request should be forwarded to.
+127.0.0.1:57730: GET http://127.0.0.1:8000/health
+ << Connection killed: Request destination unknown. Unable to figure out where this request should be forwarded to.
+[19:26:08.035][127.0.0.1:57730] client disconnect
+[19:26:38.037][127.0.0.1:32946] client connect
+[19:26:38.039][127.0.0.1:32946] server connection to 127.0.0.1:8000 killed before connect: Request destination unknown. Unable to figure out where this request should be forwarded to.
+127.0.0.1:32946: GET http://127.0.0.1:8000/health
+ << Connection killed: Request destination unknown. Unable to figure out where this request should be forwarded to.
+[19:26:38.040][127.0.0.1:32946] client disconnect
+[19:27:08.042][127.0.0.1:60670] client connect
+[19:27:08.044][127.0.0.1:60670] server connection to 127.0.0.1:8000 killed before connect: Request destination unknown. Unable to figure out where this request should be forwarded to.
+127.0.0.1:60670: GET http://127.0.0.1:8000/health
+ << Connection killed: Request destination unknown. Unable to figure out where this request should be forwarded to.
+[19:27:08.045][127.0.0.1:60670] client disconnect
+[19:27:38.047][127.0.0.1:35376] client connect
+[19:27:38.048][127.0.0.1:35376] server connection to 127.0.0.1:8000 killed before connect: Request destination unknown. Unable to figure out where this request should be forwarded to.
+127.0.0.1:35376: GET http://127.0.0.1:8000/health
+ << Connection killed: Request destination unknown. Unable to figure out where this request should be forwarded to.
+[19:27:38.049][127.0.0.1:35376] client disconnect

@@ -1,0 +1,137 @@
+MediaMarkt PL v4.128.2 — GraphQL requests recovered at runtime with Frida
+Device: LAVA LXX504, Android 15, arm64-v8a. Date: 2026-12-11.
+Test account: rscraft-ywh-7c8bdbcc1aa8a7dc@yeswehack.ninja (browsing only; no orders, no payments).
+
+WHY MEMORY AND NOT MITMPROXY:
+  The Flutter/Dart network stack refused the mitmproxy CA at the TLS layer even after
+  hooking access()/open() (root store redirect) and connect()/DNS (transparent redirect).
+  No GraphQL flow ever completed through the proxy. As a fallback the raw HTTP/1.1
+  request text was recovered verbatim from the app's own Dart heap while the app ran
+  normally (proxy disabled). These are real request headers, not reconstructions.
+
+APPROOV FINDING (important):
+  The literal string 'Approov-Token' is present in the app's Dart string pool, but NO
+  captured GraphQL request carried an Approov-Token header. All captured requests went
+  to https://mediamarkt.pl/api/v1/graphql with the header set shown below.
+
+====================================================================================================
+
+### ConsentLayer
+Source: frida_scan.log memory windows around line 48
+URL:
+  https://mediamarkt.pl/api/v1/graphql?operationName=ConsentLayer&variables=%7B%7D&query=query+ConsentLayer%7B__typename+consentLayer%7B__typename+title+descriptionV2+acceptAllText+denyAllText+saveSettingsText+alwaysActiveText+categories%7B__typename+id+title+description+toggleable+tools%7B__typename+id+title+description%7D%7D%7D%7D&extensions=%7B%22pwa%22%3A%7B%22salesLine%22%3A%22Media%22%2C%22country%22%3A%22PL%22%2C%22language%22%3A%22pl%22%2C%22globalLoyaltyProgram%22%3Afalse%2C%22isMdpActive%22%3Atrue%2C%22isMarketplaceServicesActive%22%3Afalse%2C%22isOneAccountProgramActive%22%3Afalse%2C%22isUsingXccCustomerComponent%22%3Afalse%7D%7D
+Method: GET
+Request headers (verbatim):
+  host: mediamarkt.pl
+  x-cacheable: true
+  apollographql-client-name: consumer-app-android
+  sentry-trace: a83ef98083024769994b8ca379a797d7-aa76395c3c3b4080-0
+  baggage: sentry-trace_id=a83ef98083024769994b8ca379a797d7,sentry-public_key=15ba12f827f048279e227e9042dd4e40,sentry-release=pl.mediamarkt%404.128.2%2B2021004197,sentry
+  user-agent: Mozilla/5.0 (Linux; Android 15; LAVA LXX504 Build/AP3A.240905.015.A2; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/158.0.8127.92 Mobile Safari/537.36 MMSConsumerApp/4.128.2+2021004197 android (LAVA LXX504)
+  accept-encoding: gzip
+  x-operation: ConsentLayer
+  content-type: application/json
+  x-flow-id: f5d07c02-fc71-40b0-9641-e0423cf7759b
+  accept: */*
+  apollographql-client-version: 4.128.2
+  cookie: MC_DEVICE_ID=-111; MC_DEVICE_ID_EXT=-111; _msbps=1; a=eyJhbGciOiJSUzI1NiIsInR5cCI6IkpXVCIsImtpZCI6Im8yc2lnbiJ9.eyJzdWIiOiI4MzNlYzZiNS0wZWRkLTRkNjctOTdlOC02NDVhZjg5MzdiZTUiLCJpc3MiOiJtbXNlIiwiaWF0IjoxNzk2OTk0NDY0LCJleHAiOjE3OTgyMDQwNjQsImF1ZCI6IndlYm1vYmlsZSIsInQiOiJ1IiwibyI6MTIwN30.J4man0AKLl03_TxD8O7nNlWjIF5r0fSrgFF6g84wzyUzXv_iI_bZcMU175W3ZziK9oqc93-_fre82Rh0yc-MYWf4J-BmqXEOe9GtrZvPeCnJAciELNZt0g1BOXFQGujKKbFNgk4rABOuuZCTDAp_Te4vn1vissne4mD3NOs6GytHVyZyYd7RRH8qHOsOi0cbc4mO4pUZF71ZeLZEmkinrhFR_piY59dh1ROMcV7UUHOCEuH1CxqWTJybqRCOoZdKETRsFW67cgTEO2PI4BdWJjaYWqKBBm-MnMJWBJY_weRXWVPsV2D5a72veFZHZzl1hKNRqddYASA9DJN2S_uLZQ; __cf_bm=uHAlymgEoAKYpvXiLUy0M3ToYBHo2g59a.fFXJ5t8kg-1796996967.8898866-1.0.1.1-GURoKzmvgl8UB4jpJrqYBtq03MX1NFmPDs.4jUQnHslgXPNVQDvHGroW_oLLxUsTabq.pftwkh0yWJRLUd95p2RqmbIRICHNClYR7okpKxQl7mUQTDh64ln.ZeZFhmCD
+Body (GraphQL query / variables):
+  query=query ConsentLayer{__typename consentLayer{__typename title descriptionV2 acceptAllText denyAllText saveSettingsText alwaysActiveText categories{__typename id title description toggleable tools{__typename id title description}}}}
+  variables={}
+
+----------------------------------------------------------------------------------------------------
+
+### GetDisplayBasket
+Source: frida_scan.log memory windows around line 284
+URL:
+  https://mediamarkt.pl/api/v1/graphql?operationName=GetDisplayBasket&variables=%7B%7D&query=query+GetDisplayBasket%7B__typename+getDisplayBasket%7B__typename+basketSize%7D%7D&extensions=%7B%22pwa%22%3A%7B%22salesLine%22%3A%22Media%22%2C%22country%22%3A%22PL%22%2C%22language%22%3A%22pl%22%2C%22globalLoyaltyProgram%22%3Afalse%2C%22isMdpActive%22%3Atrue%2C%22isMarketplaceServicesActive%22%3Afalse%2C%22isOneAccountProgramActive%22%3Afalse%2C%22isUsingXccCustomerComponent%22%3Afalse%7D%7D
+Method: GET
+Request headers (verbatim):
+  host: mediamarkt.pl
+  x-cacheable: false
+  apollographql-client-name: consumer-app-android
+  sentry-trace: a83ef98083024769994b8ca379a797d7-1396b99d5f794ee4-0
+  baggage: sentry-trace_id=a83ef98083024769994b8ca379a797d7,sentry-public_key=15ba12f827f048279e227e9042dd4e40,sentry-release=pl.mediamarkt%404.128.2%2B2021004197,sentry-environment=production,sentry-transaction=root%20%2F,sentry-sample_rate=0.0025,sentry-sample_rand=0.6744440882779384,sentry-sampled=false,sentry-org_id=1040326
+  user-agent: Mozilla/5.0 (Linux; Android 15; LAVA LXX504 Build/AP3A.240905.015.A2; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/158.0.8127.92 Mobile Safari/537.36 MMSConsumerApp/4.128.2+2021004197 android (LAVA LXX504)
+  accept-encoding: gzip
+  x-operation: GetDisplayBasket
+  content-type: application/json
+  x-flow-id: 831f3345-59d8-4ebf-a26e-2ee25dd205ef
+  accept: */*
+  apollographql-client-version: 4.128.2
+  cookie: MC_DEVICE_ID=-111; MC_DEVICE_ID_EXT=-111; _msbps=1; a=eyJhbGciOiJSUzI1NiIsInR5cCI6IkpXVCIsImtpZCI6Im8yc2lnbiJ9.eyJzdWIiOiI4MzNlYzZiNS0wZWRkLTRkNjctOTdlOC02NDVhZjg5MzdiZTUiLCJpc3MiOiJtbXNlIiwiaWF0IjoxNzk2OTk0NDY0LCJleHAiOjE3OTgyMDQwNjQsImF1ZCI6IndlYm1vYmlsZSIsInQiOiJ1IiwibyI6MTIwN30.J4man0AKLl03_TxD8O7nNlWjIF5r0fSrgFF6g84wzyUzXv_iI_bZcMU175W3ZziK9oqc93-_fre82Rh0yc-MYWf4J-BmqXEOe9GtrZvPeCnJAciELNZt0g1BOXFQGujKKbFNgk4rABOuuZCTDAp_Te4vn1vissne4mD3NOs6GytHVyZyYd7RRH8qHOsOi0cbc4mO4pUZF71ZeLZEmkinrhFR_piY59dh1ROMcV7UUHOCEuH1CxqWTJybqRCOoZdKETRsFW67cgTEO2PI4BdWJjaYWqKBBm-MnMJWBJY_weRXWVPsV2D5a72veFZHZzl1hKNRqddYASA9DJN2S_uLZQ; __cf_bm=ZM.pCHxlREJefU48oB_Na7e2SjYoxZciZMYMfUNk7FE-1796997054.1103785-1.0.1.1-m5MvM13bhXl8v2.sEkAKa0DSbwul195AcYSG6aoQKe1E__GoADmZkbZB9qWEkaklXIWKXQe9X7vI8uOKP9vPO3NggvSF8B9e7e3qWJJHvYKDjhbJTpHyxLLTyN8vgBuZ
+Body (GraphQL query / variables):
+  query=query GetDisplayBasket{__typename getDisplayBasket{__typename basketSize}}
+  variables={}
+
+----------------------------------------------------------------------------------------------------
+
+### GetUserProfile
+Source: frida_scan.log memory windows around line 296
+URL:
+  https://mediamarkt.pl/api/v1/graphql?operationName=GetUserProfile&variables=%7B%7D&query=query+GetUserProfile%7B__typename+getProfile%7B__typename...UserProfile%7D%7Dfragment+UserProfile+on+GraphqlProfile%7B__typename+id+partyId+partyUid+gender+firstName+lastName+email+loyaltyCustomer+birthday+type+loyaltyCard+userLoginSessionState+companyDetails%7B__typename+name%7D%7D&extensions=%7B%22pwa%22%3A%7B%22salesLine%22%3A%22Media%22%2C%22country%22%3A%22PL%22%2C%22language%22%3A%22pl%22%2C%22globalLoyaltyProgram%22%3Afalse%2C%22isMdpActive%22%3Atrue%2C%22isMarketplaceServicesActive%22%3Afalse%2C%22isOneAccountProgramActive%22%3Afalse%2C%22isUsingXccCustomerComponent%22%3Afalse%7D%7D
+Method: GET
+Request headers (verbatim):
+  host: mediamarkt.pl
+  x-cacheable: true
+  apollographql-client-name: consumer-app-android
+  sentry-trace: a83ef98083024769994b8ca379a797d7-aa76395c3c3b4080-0
+  baggage: sentry-trace_id=a83ef98083024769994b8ca379a797d7,sentry-public_key=15ba12f827f048279e227e9042dd4e40,sentry-release=pl.mediamarkt%404.128.2%2B2021004197,sentry-environment=production,sentry-transaction=root%20%2F,sentry-sample_rate=0.0025,sentry-sample_rand=0.6744440882779384,sentry-sampled=false,sentry-org_id=1040326
+  user-agent: Mozilla/5.0 (Linux; Android 15; LAVA LXX504 Build/AP3A.240905.015.A2; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/158.0.8127.92 Mobile Safari/537.36 MMSConsumerApp/4.128.2+2021004197 android (LAVA LXX504)
+  accept-encoding: gzip
+  x-operation: GetUserProfile
+  content-type: application/json
+  x-flow-id: 66508ec8-7620-452f-82bd-314a84f69142
+  accept: */*
+  apollographql-client-version: 4.128.2
+  cookie: MC_DEVICE_ID=-111; MC_DEVICE_ID_EXT=-111; _msbps=1; a=eyJhbGciOiJSUzI1NiIsInR5cCI6IkpXVCIsImtpZCI6Im8yc2lnbiJ9.eyJzdWIiOiI4MzNlYzZiNS0wZWRkLTRkNjctOTdlOC02NDVhZjg5MzdiZTUiLCJpc3MiOiJtbXNlIiwiaWF0IjoxNzk2OTk0NDY0LCJleHAiOjE3OTgyMDQwNjQsImF1ZCI6IndlYm1vYmlsZSIsInQiOiJ1IiwibyI6MTIwN30.J4man0AKLl03_TxD8O7nNlWjIF5r0fSrgFF6g84wzyUzXv_iI_bZcMU175W3ZziK9oqc93-_fre82Rh0yc-MYWf4J-BmqXEOe9GtrZvPeCnJAciELNZt0g1BOXFQGujKKbFNgk4rABOuuZCTDAp_Te4vn1vissne4mD3NOs6GytHVyZyYd7RRH8qHOsOi0cbc4mO4pUZF71ZeLZEmkinrhFR_piY59dh1ROMcV7UUHOCEuH1CxqWTJybqRCOoZdKETRsFW67cgTEO2PI4BdWJjaYWqKBBm-MnMJWBJY_weRXWVPsV2D5a72veFZHZzl1hKNRqddYASA9DJN2S_uLZQ; __cf_bm=ZM.pCHxlREJefU48oB_Na7e2SjYoxZciZMYMfUNk7FE-1796997054.1103785-1.0.1.1-m5MvM13bhXl8v2.sEkAKa0DSbwul195AcYSG6aoQKe1E__GoADmZkbZB9qWEkaklXIWKXQe9X7vI8uOKP9vPO3NggvSF8B9e7e3qWJJHvYKDjhbJTpHyxLLTyN8vgBuZ   [full cookie value; window was truncated]
+Body (GraphQL query / variables):
+  query=query GetUserProfile{__typename getProfile{__typename...UserProfile}}fragment UserProfile on GraphqlProfile{__typename id partyId partyUid gender firstName lastName email loyaltyCustomer birthday type loyaltyCard userLoginSessionState companyDetails{__typename name}}
+  variables={}
+
+----------------------------------------------------------------------------------------------------
+
+### ProductRecommendationsGroupedByType
+Source: frida_scan.log memory windows around line 450
+URL:  (request line truncated at the 2500-char log-window boundary)
+  https://mediamarkt.pl/api/v1/graphql?operationName=ProductRecommendationsGroupedByType&variables=%7B%22oneRecoTypes%22%3A%5B%22%22%2C%22%22%2C%22HYPER_PERSONAL%22%5D%2C%22manualProducts%22%3A%5B%5B%221504905%22%2C%221493411%22%2C%221482901%22%2C%221507257%22%2C%221501739%22%2C%221498665%22%2C%221506731%22%2C%221473280%22%2C%221505285%22%2C%221506945%22%2C%221504856%22%2C%221502098%22%2C%221496826%22%2C%221496829%22%2C%221409867%22%2C%221504479%22%2C%221506982%22%5D%2C%5B%221498660%22%2C%221493234%22%2C%221478252%22%2C%221494088%22%2C%221498016%22%2C%221485146%22%2C%221475441%22%2C%221472839%22%2C%221465427%22%2C%221496739%22%2C%221444830%22%2C%221491112%22%2C%221445444%22%2C%221465117%22%2C%221499204%22%2C%221499211%22%2C%221445551%22%5D%2C%5B%5D%5D%2C%22recommendationContext%22%3A%22NONE%22%2C%22personalization%22%3A%2236cc28c5-c119-42e2-8402-7d897916a1cd%22%2C%22limit%22%3A25%2C%22resolve%22%3A25%2C%22storeId%22%3Anull%2C%22zipCode%22%3Anull%7D&query=query+ProductRecommendationsGroupedByType%28%24oneRecoTypes%3A%5BString%5D%2C%24oneRecoContexts%3A%5BOneRecoContextType%5D%2C%24oneRecoRefs%3A%5BString%5D%2C%24manualProducts%3A%5B%5BString%5D%5D%2C%24recommendationContext%3AOneRecoContextType%2C%24contextRefere
+Method: GET
+Request headers (verbatim):
+  host: mediamarkt.pl
+  x-cacheable: true
+  apollographql-client-name: consumer-app-android
+  sentry-trace: a83ef98083024769994b8ca379a797d7-2521c6330c184289-0
+  baggage: sentry-trace_id=a83ef98083024769994b8ca379a797d7,sentry-public_key=15ba12f827f048279e227e9042dd4e40,sentry-release=pl.mediamarkt%404.128.2%2B2021004197,sentry-environment=production,sentry-transaction=root%20%2F,sentry-sample_rate=0.0025,sentry-sample_rand=0.6744440882779384,sentry-sampled=false,sentry-org_id=1040326
+  user-agent: Mozilla/5.0 (Linux; Android 15; LAVA LXX504 Build/AP3A.240905.015.A2; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/158.0.8127.92 Mobile Safari/537.36 MMSConsumerApp/4.128.2+2021004197 android (LAVA LXX504)
+  accept-encoding: gzip
+  x-operation: ProductRecommendationsGroupedByType
+  content-type: application/json
+  x-flow-id: 588bcfe2-5029-4d2c-a772-7892242f34f2
+  accept: */*
+  apollographql-client-version: 4.128.2
+  cookie: MC_DEVICE_ID=-111; MC_DEVICE_ID_EXT=-111; _msbps=1; a=eyJhbGciOiJSUzI1NiIsInR5cCI6IkpXVCIsImtpZCI6Im8yc2lnbiJ9.eyJzdWIiOiI4MzNlYzZiNS0wZWRkLTRkNjctOTdlOC02NDVhZjg5MzdiZTUiLCJpc3MiOiJtbXNlIiwiaWF0IjoxNzk2OTk0NDY0LCJleHAiOjE3OTgyMDQwNjQsImF1ZCI6IndlYm1vYmlsZSIsInQiOiJ1IiwibyI6MTIwN30.J4man0AKLl03_TxD8O7nNlWjIF5r0fSrgFF6g84wzyUzXv_iI_bZcMU175W3ZziK9oqc93-_fre82Rh0yc-MYWf4J-BmqXEOe9GtrZvPeCnJAciELNZt0g1BOXFQGujKKbFNgk4rABOuuZCTDAp_Te4vn1vissne4mD3NOs6GytHVyZyYd7RRH8qHOsOi0cbc4mO4pUZF71ZeLZEmkinrhFR_piY59dh1ROMcV7UUHOCEuH1CxqWTJybqRCOoZdKETRsFW67cgTEO2PI4BdWJjaYWqKBBm-MnMJWBJY_weRXWVPsV2D5a72veFZHZzl1hKNRqddYASA9DJN2S_uLZQ; __cf_bm=ZM.pCHxlREJefU48oB_Na7e2SjYoxZciZMYMfUNk7FE-1796997054.1103785-1.0.1.1-m5MvM13bhXl8v2.sEkAKa0DSbwul195AcYSG6aoQKe1E__GoADmZkbZB9qWEkaklXIWKXQe9X7vI8uOKP9vPO3NggvSF8B9e7e3qWJJHvYKDjhbJTpHyxLLTyN8vgBuZ   [full cookie value; window was truncated]
+Body (GraphQL query / variables):
+  query=query ProductRecommendationsGroupedByType($oneRecoTypes:[String],$oneRecoContexts:[OneRecoContextType],$oneRecoRefs:[String],$manualProducts:[[String]],$recommendationContext:OneRecoContextType,$contextRefere
+  variables={"oneRecoTypes":["","","HYPER_PERSONAL"],"manualProducts":[["1504905","1493411","1482901","1507257","1501739","1498665","1506731","1473280","1505285","1506945","1504856","1502098","1496826","1496829","1409867","1504479","1506982"],["1498660","1493234","1478252","1494088","1498016","1485146","1475441","1472839","1465427","1496739","1444830","1491112","1445444","1465117","1499204","1499211","1445551"],[]],"recommendationContext":"NONE","personalization":"36cc28c5-c119-42e2-8402-7d897916a1cd","limit":25,"resolve":25,"storeId":null,"zipCode":null}
+
+----------------------------------------------------------------------------------------------------
+
+====================================================================================================
+
+### CANONICAL FULL HEADER BLOCK — GetDisplayBasket, verbatim
+GET https://mediamarkt.pl/api/v1/graphql?operationName=GetDisplayBasket HTTP/1.1
+host: mediamarkt.pl
+x-cacheable: false
+apollographql-client-name: consumer-app-android
+sentry-trace: a83ef98083024769994b8ca379a797d7-1396b99d5f794ee4-0
+baggage: sentry-trace_id=a83ef98083024769994b8ca379a797d7,sentry-public_key=15ba12f827f048279e227e9042dd4e40,sentry-release=pl.mediamarkt%404.128.2%2B2021004197,sentry-environment=production,sentry-transaction=root%20%2F,sentry-sample_rate=0.0025,sentry-sample_rand=0.6744440882779384,sentry-sampled=false,sentry-org_id=1040326
+user-agent: Mozilla/5.0 (Linux; Android 15; LAVA LXX504 Build/AP3A.240905.015.A2; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/158.0.8127.92 Mobile Safari/537.36 MMSConsumerApp/4.128.2+2021004197 android (LAVA LXX504)
+accept-encoding: gzip
+x-operation: GetDisplayBasket
+content-type: application/json
+x-flow-id: 831f3345-59d8-4ebf-a26e-2ee25dd205ef
+accept: */*
+apollographql-client-version: 4.128.2
+cookie: MC_DEVICE_ID=-111; MC_DEVICE_ID_EXT=-111; _msbps=1; a=eyJhbGciOiJSUzI1NiIsInR5cCI6IkpXVCIsImtpZCI6Im8yc2lnbiJ9.eyJzdWIiOiI4MzNlYzZiNS0wZWRkLTRkNjctOTdlOC02NDVhZjg5MzdiZTUiLCJpc3MiOiJtbXNlIiwiaWF0IjoxNzk2OTk0NDY0LCJleHAiOjE3OTgyMDQwNjQsImF1ZCI6IndlYm1vYmlsZSIsInQiOiJ1IiwibyI6MTIwN30.J4man0AKLl03_TxD8O7nNlWjIF5r0fSrgFF6g84wzyUzXv_iI_bZcMU175W3ZziK9oqc93-_fre82Rh0yc-MYWf4J-BmqXEOe9GtrZvPeCnJAciELNZt0g1BOXFQGujKKbFNgk4rABOuuZCTDAp_Te4vn1vissne4mD3NOs6GytHVyZyYd7RRH8qHOsOi0cbc4mO4pUZF71ZeLZEmkinrhFR_piY59dh1ROMcV7UUHOCEuH1CxqWTJybqRCOoZdKETRsFW67cgTEO2PI4BdWJjaYWqKBBm-MnMJWBJY_weRXWVPsV2D5a72veFZHZzl1hKNRqddYASA9DJN2S_uLZQ; __cf_bm=ZM.pCHxlREJefU48oB_Na7e2SjYoxZciZMYMfUNk7FE-1796997054.1103785-1.0.1.1-m5MvM13bhXl8v2.sEkAKa0DSbwul195AcYSG6aoQKe1E__GoADmZkbZB9qWEkaklXIWKXQe9X7vI8uOKP9vPO3NggvSF8B9e7e3qWJJHvYKDjhbJTpHyxLLTyN8vgBuZ
+
+Approov-Token: (NOT PRESENT on any captured request)

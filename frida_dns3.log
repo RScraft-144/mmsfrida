@@ -1,0 +1,141 @@
+     ____
+    / _  |   Frida 17.31.1 - A world-class dynamic instrumentation toolkit
+   | (_| |
+    > _  |   Commands:
+   /_/ |_|       help      -> Displays the help system
+   . . . .       object?   -> Display information about 'object'
+   . . . .       exit/quit -> Exit
+   . . . .
+   . . . .   Prefer a GUI? Luma is the official Frida app, with a live REPL,
+   . . . .   persistent sessions & collaboration. https://luma.frida.re/
+   . . . .
+   . . . .   Connected to LAVA LXX504 (id=AGN2DK23IB034356)
+Attaching...
+[+] hooked getaddrinfo
+[+] hooked android_getaddrinfofornet
+[+] hooked android_getaddrinfofornetcontext
+[+] net logger installed
+[LAVA LXX504::Gadget ]-> [connect] 2600:1901:0:5e8a:0:0:0:0:443 fam=10
+[dns] mediamarkt.pl
+[dns] mediamarkt.pl
+[resolver] android_getaddrinfofornetcontext mediamarkt.pl
+[resolver] getaddrinfo mediamarkt.pl
+[connect] 141.101.90.99:443 fam=2
+[resolver] android_getaddrinfofornetcontext mediamarkt.pl
+[resolver] getaddrinfo mediamarkt.pl
+[connect] 141.101.90.97:443 fam=2
+[connect] 2600:1901:0:5e8a:0:0:0:0:443 fam=10
+[connect] 2404:6800:4007:80b:0:0:0:200a:443 fam=10
+[dns] mediamarkt.pl
+[dns] mediamarkt.pl
+[resolver] android_getaddrinfofornetcontext mediamarkt.pl
+[resolver] getaddrinfo mediamarkt.pl
+[connect] 2a06:98c1:3200:0:0:0:90:0:443 fam=10
+[resolver] android_getaddrinfofornetcontext mediamarkt.pl
+[resolver] getaddrinfo mediamarkt.pl
+[connect] 2a06:98c1:3200:0:0:0:90:1:443 fam=10
+[dns] mediamarkt.pl
+[resolver] android_getaddrinfofornetcontext mediamarkt.pl
+[resolver] getaddrinfo mediamarkt.pl
+[connect] 141.101.90.96:443 fam=2
+[dns] mediamarkt.pl
+[resolver] android_getaddrinfofornetcontext mediamarkt.pl
+[resolver] getaddrinfo mediamarkt.pl
+[connect] 141.101.90.98:443 fam=2
+[dns] ota.eu.phrase.com
+[dns] ota.eu.phrase.com
+[dns] mediamarkt.pl
+[resolver] android_getaddrinfofornetcontext mediamarkt.pl
+[resolver] getaddrinfo mediamarkt.pl
+[connect] 141.101.90.96:443 fam=2
+[dns] mediamarkt.pl
+[resolver] android_getaddrinfofornetcontext mediamarkt.pl
+[resolver] getaddrinfo mediamarkt.pl
+[connect] 141.101.90.98:443 fam=2
+[connect] 64:ff9b:0:0:0:0:2e89:5daa:443 fam=10
+[connect] 64:ff9b:0:0:0:0:22fb:a608:443 fam=10
+[connect] 2600:1901:0:5e8a:0:0:0:0:443 fam=10
+[connect] 2600:1901:0:5e8a:0:0:0:0:443 fam=10
+[dns] mediamarkt.pl
+[resolver] android_getaddrinfofornetcontext mediamarkt.pl
+[resolver] getaddrinfo mediamarkt.pl
+[connect] 141.101.90.96:443 fam=2
+[dns] mediamarkt.pl
+[resolver] android_getaddrinfofornetcontext mediamarkt.pl
+[resolver] getaddrinfo mediamarkt.pl
+[connect] 141.101.90.98:443 fam=2
+[dns] mediamarkt.pl
+[resolver] android_getaddrinfofornetcontext mediamarkt.pl
+[resolver] getaddrinfo mediamarkt.pl
+[connect] 2600:1901:0:5e8a:0:0:0:0:443 fam=10
+[connect] 141.101.90.96:443 fam=2
+[dns] mediamarkt.pl
+[resolver] android_getaddrinfofornetcontext mediamarkt.pl
+[resolver] getaddrinfo mediamarkt.pl
+[connect] 141.101.90.98:443 fam=2
+[connect] 2600:1901:0:5e8a:0:0:0:0:443 fam=10
+[connect] 2600:1901:0:5e8a:0:0:0:0:443 fam=10
+[connect] 2600:1901:0:5e8a:0:0:0:0:443 fam=10
+[dns] mediamarkt.pl
+[dns] mediamarkt.pl
+[resolver] android_getaddrinfofornetcontext mediamarkt.pl
+[resolver] getaddrinfo mediamarkt.pl
+[connect] 2a06:98c1:3200:0:0:0:90:3:443 fam=10
+[resolver] android_getaddrinfofornetcontext mediamarkt.pl
+[resolver] getaddrinfo mediamarkt.pl
+[connect] 2a06:98c1:3200:0:0:0:90:0:443 fam=10
+[connect] 2600:1901:0:5e8a:0:0:0:0:443 fam=10
+[connect] 2600:1901:0:5e8a:0:0:0:0:443 fam=10
+[connect] 2600:1901:0:5e8a:0:0:0:0:443 fam=10
+[dns] mediamarkt.pl
+[dns] mediamarkt.pl
+[resolver] android_getaddrinfofornetcontext mediamarkt.pl
+[resolver] getaddrinfo mediamarkt.pl
+[connect] 141.101.90.98:443 fam=2
+[resolver] android_getaddrinfofornetcontext mediamarkt.pl
+[resolver] getaddrinfo mediamarkt.pl
+[connect] 141.101.90.97:443 fam=2
+[connect] 2600:1901:0:5e8a:0:0:0:0:443 fam=10
+[connect] 2600:1901:0:5e8a:0:0:0:0:443 fam=10
+[dns] mediamarkt.pl
+[dns] mediamarkt.pl
+[resolver] android_getaddrinfofornetcontext mediamarkt.pl
+[resolver] getaddrinfo mediamarkt.pl
+[connect] 141.101.90.97:443 fam=2
+[resolver] android_getaddrinfofornetcontext mediamarkt.pl
+[resolver] getaddrinfo mediamarkt.pl
+[connect] 141.101.90.98:443 fam=2
+[connect] 2600:1901:0:5e8a:0:0:0:0:443 fam=10
+[connect] 2600:1901:0:5e8a:0:0:0:0:443 fam=10
+[dns] mediamarkt.pl
+[dns] mediamarkt.pl
+[resolver] android_getaddrinfofornetcontext mediamarkt.pl
+[resolver] getaddrinfo mediamarkt.pl
+[connect] 141.101.90.97:443 fam=2
+[resolver] android_getaddrinfofornetcontext mediamarkt.pl
+[resolver] getaddrinfo mediamarkt.pl
+[connect] 141.101.90.96:443 fam=2
+[connect] 2600:1901:0:5e8a:0:0:0:0:443 fam=10
+[connect] 2600:1901:0:5e8a:0:0:0:0:443 fam=10
+[dns] mediamarkt.pl
+[dns] mediamarkt.pl
+[resolver] android_getaddrinfofornetcontext mediamarkt.pl
+[resolver] getaddrinfo mediamarkt.pl
+[resolver] android_getaddrinfofornetcontext mediamarkt.pl
+[resolver] getaddrinfo mediamarkt.pl
+[connect] 2a06:98c1:3200:0:0:0:90:1:443 fam=10
+[connect] 2a06:98c1:3200:0:0:0:90:3:443 fam=10
+[connect] 2600:1901:0:5e8a:0:0:0:0:443 fam=10
+[connect] 2600:1901:0:5e8a:0:0:0:0:443 fam=10
+[dns] mediamarkt.pl
+[dns] mediamarkt.pl
+[resolver] android_getaddrinfofornetcontext mediamarkt.pl
+[resolver] getaddrinfo mediamarkt.pl
+[connect] 2a06:98c1:3200:0:0:0:90:1:443 fam=10
+[resolver] android_getaddrinfofornetcontext mediamarkt.pl
+[resolver] getaddrinfo mediamarkt.pl
+[connect] 2a06:98c1:3200:0:0:0:90:0:443 fam=10
+[connect] 2600:1901:0:5e8a:0:0:0:0:443 fam=10
+[connect] 2600:1901:0:5e8a:0:0:0:0:443 fam=10
+
+Thank you for using Frida!

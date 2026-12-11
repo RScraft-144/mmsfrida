@@ -1,0 +1,7 @@
+# Build artifacts and tooling (large, not part of the capture record)
+*.apk
+*.jar
+libx/
+__pycache__/
+*.pyc
+.DS_Store

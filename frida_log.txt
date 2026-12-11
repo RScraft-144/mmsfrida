@@ -1,0 +1,152 @@
+================================================================================
+ FRIDA RUN LOG — MediaMarkt PL (pl.mediamarkt) — 2026-12-11
+ Device: LAVA LXX504 (id=AGN2DK23IB034356), Android 15, arm64-v8a
+ Frida: 17.31.1  |  Gadget injected into merged.objection.apk
+================================================================================
+
+This file is the consolidated Frida log for the job. Attempts appear in the
+order they were run. Failure messages are quoted verbatim.
+
+--------------------------------------------------------------------------------
+ ATTEMPT 1 — NVISO disable-flutter-tls.js (upstream script)
+ Script: disable-flutter-tls.js (NVISOsecurity/disable-flutter-tls-verification)
+ Command: frida -U Gadget -l disable-flutter-tls.js
+--------------------------------------------------------------------------------
+
+     ____
+    / _  |   Frida 17.31.1 - A world-class dynamic instrumentation toolkit
+   | (_| |
+    > _  |   Commands:
+   /_/ |_|       help      -> Displays the help system
+   . . . .       object?   -> Display information about 'object'
+   . . . .       exit/quit -> Exit
+   . . . .
+   . . . .   Prefer a GUI? Luma is the official Frida app, with a live REPL,
+   . . . .   persistent sessions & collaboration. https://luma.frida.re/
+   . . . .
+   . . . .   Connected to LAVA LXX504 (id=AGN2DK23IB034356)
+Attaching...
+[+] Pattern version: Jun 17 2026
+[+] Arch: arm64
+[+] Platform:  linux
+[ ] Locating Flutter library 1/5
+[+] Flutter library located
+[LAVA LXX504::Gadget ]-> [ ] Locating Flutter library 1/5
+[+] Flutter library located
+[ ] Locating Flutter library 2/5
+[+] Flutter library located
+[ ] Locating Flutter library 3/5
+[+] Flutter library located
+[ ] Locating Flutter library 4/5
+[+] Flutter library located
+[ ] Locating Flutter library 5/5
+[+] Flutter library located
+
+
+[!] libFlutter was found, but ssl_verify_peer_cert could not be located
+Please open an issue at https://github.com/NVISOsecurity/disable-flutter-tls-verification/issues
+
+
+
+Thank you for using Frida!
+
+ROOT CAUSE: libflutter.so reports Dart 3.13.7 (stable, Thu Oct 22 2026), a build
+newer than the pattern set shipped with the NVISO script. The ssl_verify_peer_cert
+symbol cannot be located in this engine, so the patch cannot be applied.
+
+--------------------------------------------------------------------------------
+ ATTEMPT 2 — CA-store redirect (hook access/open/fopen -> mitmproxy CA)
+ Script: ca-redirect.js
+--------------------------------------------------------------------------------
+
+[+] wrote CA to /data/user/0/pl.mediamarkt/cache/mitm-ca.pem
+[+] hooked open
+[+] hooked openat
+[+] hooked fopen
+[+] CA redirect active
+
+Result: no effect. The access/open hooks were never reached for the CA paths on
+the requests that mattered, and TLS still failed:
+
+  Client TLS handshake failed. The client does not trust the proxy's certificate
+  for o1040326.ingest.us.sentry.io (OpenSSL Error([('SSL routines', '',
+  'ssl/tls alert certificate unknown')]))
+  Client TLS handshake failed. The client does not trust the proxy's certificate
+  for firestore.googleapis.com (OpenSSL Error([('SSL routines', '',
+  'ssl/tls alert certificate unknown')]))
+
+Conclusion: Dart/Flutter does not read the Android system CA store through
+access()/open() at request time here. The trust store is resolved before our
+hooks are in place (or a bundled root list is used).
+
+--------------------------------------------------------------------------------
+ ATTEMPT 3 — connect() redirect to transparent mitmproxy :8001
+ Script: redirect-connect.js  (rewrote outbound :443 to 127.0.0.1:8001)
+--------------------------------------------------------------------------------
+
+First version wrote an IPv4 sockaddr onto IPv6 sockets and used the wrong port
+byte order, producing:
+
+  [redir-fail] ret=-1
+
+After the sockaddr/byte-order fixes the connects still failed:
+
+  [redir-fail] fd=365 fam=2 errno=-999
+  [redir-fail] fd=387 fam=2 errno=-999
+  [redir-fail] fd=388 fam=2 errno=-999
+
+A direct libc connect() test from inside the app process to 127.0.0.1:8000/8001
+also returned -1 (loopback from the app sandbox was refused), so the transparent
+listener never received a single connection:
+
+  {"phase": "client_connected_pm", ... "proxy_mode": "ProxyMode.parse('regular@8000')"}
+  (0 records with proxy_mode transparent@8001)
+
+--------------------------------------------------------------------------------
+ ATTEMPT 4 — DNS rewrite (getaddrinfo / android_getaddrinfofornet*)
+ Script: dns-redirect.js, dns-redirect2.js
+--------------------------------------------------------------------------------
+
+First version crashed traversing a null addrinfo result:
+
+  [LAVA LXX504::Gadget ]-> [dns-redirect-err] Error: access violation accessing 0x0
+
+Second version rewrote results and logged them, but Dart kept connecting to the
+original public IPs (141.101.90.96-99:443 and IPv6):
+
+  [dns-redirect] mediamarkt.pl
+  [connect] 141.101.90.97:443 fam=2
+  [connect] 141.101.90.98:443 fam=2
+  [connect] 2600:1901:0:5e8a:0:0:0:0:443 fam=10
+
+Conclusion: the Dart resolver's results are not the ones being rewritten, or the
+resolver runs on a thread/hook path we did not intercept. No GraphQL flow ever
+reached mitmproxy.
+
+================================================================================
+ ATTEMPT 5 (SUCCESS) — direct memory scan while app ran normally
+ Script: scan-mem.js, scan-jwt.js  (proxy OFF, app not tampered at runtime)
+================================================================================
+
+Command: frida -U Gadget -l scan-mem.js > frida_scan.log
+
+Output summary:
+  === HIT markers: 222
+  Raw HTTP/1.1 GraphQL request blocks recovered: 4 distinct operations
+    - ConsentLayer
+    - GetDisplayBasket
+    - GetUserProfile
+    - ProductRecommendationsGroupedByType
+  Literal header name "Approov-Token" found in the Dart string pool, but NO
+  captured request carried an Approov-Token header.
+
+Verbatim sample hit:
+
+=== HIT graphql @0x6a0065868d (0x6a00604000+0x5468d)
+https://mediamarkt.pl/api/v1/graphql?operationName=ConsentLayer&variables=%7B%7D&query=query+ConsentLayer%7B__typename+consentLayer%7B__typename+title+descriptionV2+acceptAllText+denyAllText+saveSettingsText+alwaysActiveText+categories%7B__typename+id+title+description+toggleable+tools%7B__typename+id+title+description%7D%7D%7D%7D&extensions=%7B%22pwa%22%3A%7B%22salesLine%22%3A%22Media%22%2C%22country%22%3A%22PL%22%2C%22language%22%3A%22pl%22%2C%22globalLoyaltyProgram%22%3Afalse%2C%22isMdpActive%22%3Atrue%2C%22isMarketplaceServicesActive%22%3Afalse%2C%22isOneAccountProgramActive%22%3Afalse%2C%22isUsingXccCustomerComponent%22%3Afalse%7D%7D || mediamarkt.pl
+
+JWT scan (scan-jwt.js) found 41 distinct long eyJ... strings, mostly JWTs of
+the app's own analytics session and the cookie "a" token; none of them was an
+Approov token attached to an HTTP request.
+
+Thank you for using Frida!
